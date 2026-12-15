@@ -14,6 +14,8 @@
  */
 
 // Textos y dibujos de los extras (tarjetas del formulario de reserva).
+// Extras destacados arriba del todo. Vacío = cada extra aparece solo en su bloque.
+const EXTRAS_POPULARES = [];
 const EXTRAS_TX = {
   es: { populares: 'Lo que más se pide', gratis: 'Gratis', consultar: 'A consultar', elegido: 'elegido', elegidos: 'elegidos', extra: 'extra', extras: 'extras', efectivo: 'en efectivo', aConsultar: 'a consultar' },
   en: { populares: 'Most popular', gratis: 'Free', consultar: 'On request', elegido: 'selected', elegidos: 'selected', extra: 'extra', extras: 'extras', efectivo: 'in cash', aConsultar: 'to confirm' }
@@ -492,7 +494,7 @@ const Reservas = {
     const abiertos = new Set($$('#extras details[open]').map(d => d.dataset.grupo));
     const T = EXTRAS_TX[l] || EXTRAS_TX.es;
     const esEvento = this.servicio().tipo === 'evento';
-    const POPULARES = ['refrescos', 'cava', 'tardeo'];
+    const POPULARES = EXTRAS_POPULARES;
     const disponibles = EXTRAS.filter(x => !(esEvento && x.id === 'snorkel'));
     const tarjeta = x => {
       const chip = x.gratis
@@ -608,7 +610,7 @@ const Reservas = {
     const ids = $$('#extras input:checked').map(i => i.value);
     const elegidos = ids.map(id => EXTRAS.find(x => x.id === id)).filter(Boolean);
     $$('#extras [data-cuenta]').forEach(c => {
-      const n = elegidos.filter(x => x.grupo === c.dataset.cuenta && !['refrescos', 'cava', 'tardeo'].includes(x.id)).length;
+      const n = elegidos.filter(x => x.grupo === c.dataset.cuenta && !EXTRAS_POPULARES.includes(x.id)).length;
       c.textContent = n ? `${n} ${n === 1 ? T.elegido : T.elegidos}` : '';
       c.classList.toggle('on', n > 0);
     });

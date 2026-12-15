@@ -403,7 +403,7 @@ const EVENTOS = [
 // aviso: texto que se muestra al marcarlo. grupo: apartado del formulario (ver GRUPOS_EXTRAS).
 const GRUPOS_EXTRAS = {
   gratis: { es: 'Gratis, márcalo para que lo llevemos', en: 'Free, tick it so we bring it' },
-  agua: { es: 'En el agua', en: 'In the water' },
+  agua: { es: 'Water Sports', en: 'Water Sports' },
   comida: { es: 'Comida y bebida', en: 'Food and drinks', nota: { es: 'Precio y disponibilidad a consultar con el patrón según lo que necesitéis.', en: 'Price and availability to be confirmed with the skipper, depending on what you need.' } },
   fiesta: { es: 'Celebraciones y recuerdos', en: 'Celebrations and keepsakes', nota: { es: 'Precio y disponibilidad a consultar con el patrón según lo que necesitéis.', en: 'Price and availability to be confirmed with the skipper, depending on what you need.' } }
 };
@@ -424,11 +424,11 @@ const EXTRAS = [
     es: 'Deslizador (rosco hinchable)', en: 'Towable ring', precio: '60 €',
     aviso: { es: 'Máximo hora y media de uso.', en: 'Maximum use: an hour and a half.' }
   },
-  { id: 'refrescos', grupo: 'comida', es: 'Pack de refrescos, agua y hielo', en: 'Soft drinks, water and ice' },
+  { id: 'refrescos', grupo: 'comida', es: 'Refrescos, agua y hielo', en: 'Soft drinks, water and ice' },
   { id: 'cervezas', grupo: 'comida', es: 'Pack de cervezas frías', en: 'Cold beer pack' },
-  { id: 'cava', grupo: 'comida', es: 'Botella de cava con copas y hielo', en: 'Bottle of cava with glasses and ice' },
+  { id: 'cava', grupo: 'comida', es: 'Vinos y cava con copas y hielo', en: 'Wine and cava with glasses and ice' },
   { id: 'tardeo', grupo: 'comida', es: 'Pack tardeo (vino blanco, quesos, embutidos y picos)', en: 'Afternoon pack (white wine, cheese, cured meats and breadsticks)' },
-  { id: 'quesos', grupo: 'comida', es: 'Tabla de quesos e ibéricos', en: 'Cheese and Iberian ham board' },
+  { id: 'quesos', grupo: 'comida', es: 'Productos de la tierra (quesos e ibéricos)', en: 'Local produce (cheese and Iberian ham)' },
   { id: 'menu', grupo: 'comida', es: 'Menú andaluz', en: 'Andalusian food box' },
   { id: 'decoracion', grupo: 'fiesta', es: 'Decoración de celebración (globos y guirnalda)', en: 'Party decoration (balloons and banner)' },
   { id: 'pedida', grupo: 'fiesta', es: 'Pack pedida de mano (flores, cava, decoración y fotos)', en: 'Proposal pack (flowers, cava, decoration and photos)' },
