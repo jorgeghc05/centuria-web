@@ -394,6 +394,21 @@ strong { font-weight: 600; }
   font-size: clamp(1.5rem, 3vw, 2.25rem); line-height: 1; letter-spacing: -0.01em;
   color: rgba(255, 255, 255, 0.94);
 }
+.hero .waterline i:first-child { background: #7ee8dc; }
+.stern-lugar { display: grid; gap: 18px; }
+.hero-lema {
+  margin: 0; display: flex; align-items: center; gap: 14px;
+  font-family: var(--font-display); font-stretch: 110%;
+  font-size: clamp(1.4rem, 3.1vw, 2.2rem); font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase;
+  color: #fff; margin-top: -8px; text-shadow: 0 1px 14px rgba(8, 24, 44, 0.45);
+}
+.hero-lema span { display: block; width: 52px; height: 3px; border-radius: 3px; background: #7ee8dc; flex: none; }
+.hero-lema .lema-der { display: none; }
+@media (max-width: 720px) {
+  .hero-lema { justify-content: center; gap: 10px; font-size: clamp(0.95rem, 4.5vw, 1.3rem); letter-spacing: 0.1em; }
+  .hero-lema span { width: clamp(14px, 5vw, 30px); }
+  .hero-lema .lema-der { display: block; }
+}
 .hero-copy p { font-size: 1.0625rem; line-height: 1.6; color: rgba(255, 255, 255, 0.74); margin-bottom: 24px; letter-spacing: -0.005em; }
 .hero .actions { display: flex; flex-wrap: wrap; gap: 10px; }
 
