@@ -169,6 +169,7 @@ const EN = {
   cartaTexto: 'From the bay of Málaga to the cliffs of Maro. Pick an area to see the route, the distance from El Candado and the trips that go there.',
   // Portada (versión formal)
   heroKicker2: 'Private skippered charter · Málaga',
+  heroLema: '<span aria-hidden="true"></span>Live the experience<span class="lema-der" aria-hidden="true"></span>',
   heroTexto2: 'A private boat with its owner as skipper, a licensed Yacht Captain. One group per trip, up to eight guests, from Puerto Deportivo El Candado.',
   heroBoton2: 'Check availability',
   heroSalidas: 'See trips',
