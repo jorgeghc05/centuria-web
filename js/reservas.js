@@ -37,7 +37,7 @@ const TX = {
     pkDesde: 'desde',
     pkDuracion: 'Duración',
     pkSalida: 'Elige tu salida',
-    regalo: 'Bono regalo (fecha abierta, 6 meses)',
+    regalo: 'Bono regalo (se paga aquí, 6 meses)',
     personalizado: 'Plan a medida',
     infoRegalo: 'El bono no necesita fecha. Te lo preparamos por WhatsApp con el nombre de quien lo recibe.',
     infoPersonalizado: 'Cuéntanos la idea en las notas. Si eliges día y franja, lo miramos para esa fecha.',
@@ -107,7 +107,7 @@ const TX = {
     pkDesde: 'from',
     pkDuracion: 'Duration',
     pkSalida: 'Choose your trip',
-    regalo: 'Gift voucher (open date, 6 months)',
+    regalo: 'Gift voucher (pay online, 6 months)',
     personalizado: 'Tailor-made plan',
     infoRegalo: 'The voucher needs no date. We prepare it on WhatsApp with the recipient’s name.',
     infoPersonalizado: 'Tell us your idea in the notes. If you pick a day and time slot, we will check that date.',
@@ -450,6 +450,11 @@ const Reservas = {
 
   pintarFormulario() {
     const srv = this.servicio();
+    // El bono regalo se compra y se paga en su propia página, no por WhatsApp.
+    if (srv.tipo === 'regalo') {
+      location.replace('regalo.html');
+      return;
+    }
     const pago = this.esPago();
     const l = Idioma.actual;
 

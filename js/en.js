@@ -134,7 +134,7 @@ const EN = {
   faq4q: 'Can we bring food and drinks?',
   faq4a: 'Yes. There is a cool box on board; ask us about space if you are a big group.',
   faq5q: 'How does the gift voucher work?',
-  faq5a: 'Ask for it on WhatsApp by choosing “Gift voucher” in the form. It is valid for 6 months from issue and the recipient picks the date, subject to availability.',
+  faq5a: 'Buy it right here by choosing “Gift voucher”: pay by card and get it instantly, ready to print or forward. It is valid for 6 months and the recipient picks the date, subject to availability.',
   faq7q: 'Can we bring our dog?',
   faq7a: 'Yes, the boat is pet friendly. Tick it in the extras (it is free) and message the skipper on WhatsApp first to tell him about your pet: size, seasickness, etc.',
   faq6q: 'Where do we meet?',
