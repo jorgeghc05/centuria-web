@@ -158,7 +158,7 @@ strong { font-weight: 600; }
 
 /* Línea de flotación: el único motivo de marca. */
 .waterline { display: grid; gap: 4px; }
-.waterline i { display: block; height: 6px; border-radius: 999px; background: #f2c53d; }
+.waterline i { display: block; height: 6px; border-radius: 999px; background: var(--accent); }
 .waterline i + i { height: 1px; border-radius: 0; background: rgba(255, 255, 255, 0.5); }
 
 /* ---------- Cabecera ---------- */
