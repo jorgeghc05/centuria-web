@@ -1042,15 +1042,15 @@ html.sin-scroll { overflow: hidden; }
 .day .num { font-size: 0.8125rem; font-weight: 500; line-height: 1; font-variant-numeric: tabular-nums; }
 .day .franjas { display: grid; grid-template-columns: repeat(2, 1fr); gap: 2px; }
 .day .franjas i { display: block; height: 5px; border-radius: 999px; background: var(--surface-3); }
-.day .franjas i.libre { background: var(--ink); }
+.day .franjas i.libre { background: #0891b2; }
 .day .franjas i.ocupado, .day .franjas i.retenido {
   background: repeating-linear-gradient(135deg, rgba(242, 89, 42, 0.18) 0 2px, rgba(242, 89, 42, 0.55) 2px 4px);
 }
 .day:disabled .franjas i.libre { background: #c9c9cf; }
 .day.evento::after {
   content: ''; position: absolute; right: 7px; top: 7px;
-  width: 8px; height: 8px; border-radius: 50%; background: #2563eb;
-  box-shadow: 0 0 0 2px rgba(37, 99, 235, 0.22);
+  width: 8px; height: 8px; border-radius: 50%; background: #7c3aed;
+  box-shadow: 0 0 0 2px rgba(124, 58, 237, 0.22);
 }
 .day:not(:disabled):hover { border-color: var(--border-3); transform: translateY(-1px); box-shadow: var(--shadow); background: var(--bg); }
 .day[aria-pressed='true'] {
@@ -1066,11 +1066,11 @@ html.sin-scroll { overflow: hidden; }
   font-size: 0.8125rem; color: var(--text-2); align-items: center;
 }
 .cal-legend i { display: inline-block; width: 14px; height: 5px; vertical-align: 2px; margin-right: 6px; border-radius: 999px; }
-.cal-legend .k-libre { background: var(--ink); }
+.cal-legend .k-libre { background: #0891b2; }
 .cal-legend .k-ocupado { background: repeating-linear-gradient(135deg, rgba(242, 89, 42, 0.18) 0 2px, rgba(242, 89, 42, 0.55) 2px 4px); }
-.cal-legend .k-evento { background: #2563eb; border-radius: 50%; width: 8px; height: 8px; vertical-align: 1px; }
+.cal-legend .k-evento { background: #7c3aed; border-radius: 50%; width: 8px; height: 8px; vertical-align: 1px; }
 .cal-legend .k-franjas { display: inline-grid; grid-template-columns: repeat(2, 1fr); gap: 2px; width: 32px; height: auto; background: none; }
-.cal-legend .k-franjas b { display: block; height: 5px; background: var(--ink); border-radius: 999px; }
+.cal-legend .k-franjas b { display: block; height: 5px; background: #0891b2; border-radius: 999px; }
 .cal-legend .k-franjas b:nth-child(2) { opacity: 0.45; }
 
 /* Elección de hora */
