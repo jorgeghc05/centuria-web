@@ -517,7 +517,9 @@ const TuSalida = {
   htmlLlevar() {
     const s = this.salida();
     const modo = this.datos.servicio === 'delfines' ? 'delfines' : this.datos.servicio === 'dia' ? 'dia' : /^pesca/.test(this.datos.servicio) ? 'pesca' : s && s.modo === 'sol' ? 'sol' : null;
-    const lista = [...Idioma.t('llevarLista'), ...(modo ? [this.t('llevarModo')[modo]] : []), this.t('mareo')];
+    // Los fuegos son de noche: sin crema solar ni gafas de sol.
+    const base = Idioma.t('llevarLista').filter((_, i) => !(this.datos.servicio === 'fuegos-feria-2027' && i === 1));
+    const lista = [...base, ...(modo ? [this.t('llevarModo')[modo]] : []), this.t('mareo')];
     return `
       <article class="ts-card">
         <h2>${this.t('llevar')}</h2>

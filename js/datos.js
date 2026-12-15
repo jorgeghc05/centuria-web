@@ -361,7 +361,7 @@ const EVENTOS = [
   },
   {
     id: 'fuegos-feria-2027',
-    precioPersona: 200,
+    precioPersona: 210,
     horario: { inicio: '21:00', fin: '01:00' },
     fecha: '2027-08-13',
     turnos: ['tarde'],
@@ -380,7 +380,7 @@ const EVENTOS = [
   },
   {
     id: 'festival-aereo-2027',
-    precioPersona: 200,
+    precioPersona: 220,
     horario: { inicio: '11:00', fin: '16:00' },
     fecha: '2027-09-05',
     provisional: true,
