@@ -13,6 +13,19 @@
  * una franja ('manana'), una hora de salida ('09:30'), 'sol' o 'evento'.
  */
 
+// Textos y dibujos de los extras (tarjetas del formulario de reserva).
+const EXTRAS_TX = {
+  es: { populares: 'Lo que más se pide', gratis: 'Gratis', consultar: 'A consultar', elegido: 'elegido', elegidos: 'elegidos', extra: 'extra', extras: 'extras', efectivo: 'en efectivo', aConsultar: 'a consultar' },
+  en: { populares: 'Most popular', gratis: 'Free', consultar: 'On request', elegido: 'selected', elegidos: 'selected', extra: 'extra', extras: 'extras', efectivo: 'in cash', aConsultar: 'to confirm' }
+};
+const svgExtra = d => `<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">${d}</svg>`;
+const ICONOS_EXTRAS = {
+  gratis: svgExtra('<path d="M20 12v9H4v-9M2 7h20v5H2zM12 21V7M12 7H7.5a2.5 2.5 0 1 1 0-5C11 2 12 7 12 7zM12 7h4.5a2.5 2.5 0 1 0 0-5C13 2 12 7 12 7z"/>'),
+  agua: svgExtra('<path d="M2 8c2.5-2 5-2 7.5 0s5 2 7.5 0 3-1.5 5-1M2 14c2.5-2 5-2 7.5 0s5 2 7.5 0 3-1.5 5-1M2 20c2.5-2 5-2 7.5 0s5 2 7.5 0 3-1.5 5-1"/>'),
+  comida: svgExtra('<path d="M8 2h8l-1 7a3 3 0 0 1-6 0zM12 12v8M8 22h8"/>'),
+  fiesta: svgExtra('<path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8zM19 16l.8 2.2L22 19l-2.2.8L19 22l-.8-2.2L16 19l2.2-.8z"/>')
+};
+
 const TX = {
   es: {
     semana: ['L', 'M', 'X', 'J', 'V', 'S', 'D'],
@@ -473,21 +486,37 @@ const Reservas = {
 
     this.pintarHorarios();
 
-    // Extras
+    // Extras: tarjetas (siguen siendo casillas, así el resto del código no cambia),
+    // los más pedidos arriba y el resto en bloques plegables.
     const marcados = new Set($$('#extras input:checked').map(i => i.value));
-    $('#extras').innerHTML = Object.entries(GRUPOS_EXTRAS)
+    const abiertos = new Set($$('#extras details[open]').map(d => d.dataset.grupo));
+    const T = EXTRAS_TX[l] || EXTRAS_TX.es;
+    const esEvento = this.servicio().tipo === 'evento';
+    const POPULARES = ['refrescos', 'cava', 'tardeo'];
+    const disponibles = EXTRAS.filter(x => !(esEvento && x.id === 'snorkel'));
+    const tarjeta = x => {
+      const chip = x.gratis
+        ? `<span class="extra-chip extra-chip--gratis">${T.gratis}</span>`
+        : x.precio
+          ? `<span class="extra-chip extra-chip--precio">${escapar(x.precio)}</span>`
+          : `<span class="extra-chip extra-chip--consultar">${T.consultar}</span>`;
+      // Aviso propio del extra (p. ej. «máximo hora y media»), dentro de su tarjeta para que no haya dudas de a qué se refiere.
+      const nota = x.aviso && x.id !== 'mascota' ? `<span class="extra-nota">⏱ ${escapar(x.aviso[l])}</span>` : '';
+      return `<label class="extra-card"><input type="checkbox" value="${x.id}" ${marcados.has(x.id) ? 'checked' : ''}><span class="extra-ico" aria-hidden="true">${ICONOS_EXTRAS[x.grupo] || ''}</span><span class="extra-nom">${escapar(x[l])}</span>${chip}${nota}</label>`;
+    };
+    const populares = POPULARES.map(id => disponibles.find(x => x.id === id)).filter(Boolean);
+    const bloqueTop = populares.length
+      ? `<p class="extras-grupo">${T.populares}</p><div class="extras-rejilla">${populares.map(tarjeta).join('')}</div>`
+      : '';
+    const grupos = Object.entries(GRUPOS_EXTRAS)
       .map(([grupo, titulo]) => {
-        // En las fechas especiales no se ofrece el kit de snorkel.
-        const esEvento = this.servicio().tipo === 'evento';
-        const items = EXTRAS.filter(x => x.grupo === grupo && !(esEvento && x.id === 'snorkel'))
-          .map(x => `<label><input type="checkbox" value="${x.id}" ${marcados.has(x.id) ? 'checked' : ''}> ${escapar(x[l])}${x.gratis || !x.precio ? '' : ` (${x.precio})`}</label>`)
-          .join('');
-        const nota = titulo.nota ? `<p class="aviso-grupo aviso-grupo--nota">${escapar(titulo.nota[l])}</p>` : '';
-        // Aviso propio del grupo (p. ej. «máximo hora y media» en los del agua), justo debajo de sus casillas.
-        if (!items) return '';
-        return `<p class="extras-grupo">${escapar(titulo[l])}</p>${nota}${items}<p class="aviso-grupo" data-grupo="${grupo}" hidden></p>`;
+        const items = disponibles.filter(x => x.grupo === grupo && !POPULARES.includes(x.id));
+        if (!items.length) return '';
+        const abierto = abiertos.has(grupo) || items.some(x => marcados.has(x.id));
+        return `<details class="extras-bloque" data-grupo="${grupo}" ${abierto ? 'open' : ''}><summary><span class="extra-ico" aria-hidden="true">${ICONOS_EXTRAS[grupo] || ''}</span><span class="extras-bloque-tit">${escapar(grupo === 'gratis' ? T.gratis : titulo[l])}</span><span class="extras-bloque-cuenta" data-cuenta="${grupo}"></span></summary><div class="extras-rejilla">${items.map(tarjeta).join('')}</div></details>`;
       })
       .join('');
+    $('#extras').innerHTML = `${bloqueTop}${grupos}<div class="extras-barra" id="extras-barra" hidden></div>`;
     this.pintarAvisosExtras();
 
     this.pintarResumen();
@@ -573,9 +602,31 @@ const Reservas = {
       <div class="linea-pista">${tramos}${salida}</div><div class="linea-horas">${marcas}</div></div>${pie}`;
   },
 
+  // Contador de cada bloque y barra fija con el total de extras.
+  pintarBarraExtras() {
+    const T = EXTRAS_TX[Idioma.actual] || EXTRAS_TX.es;
+    const ids = $$('#extras input:checked').map(i => i.value);
+    const elegidos = ids.map(id => EXTRAS.find(x => x.id === id)).filter(Boolean);
+    $$('#extras [data-cuenta]').forEach(c => {
+      const n = elegidos.filter(x => x.grupo === c.dataset.cuenta && !['refrescos', 'cava', 'tardeo'].includes(x.id)).length;
+      c.textContent = n ? `${n} ${n === 1 ? T.elegido : T.elegidos}` : '';
+      c.classList.toggle('on', n > 0);
+    });
+    const barra = $('#extras-barra');
+    if (!barra) return;
+    const dinero = precioExtras(ids);
+    const aConsultar = elegidos.filter(x => !x.gratis && !x.precio).length;
+    const partes = [`${elegidos.length} ${elegidos.length === 1 ? T.extra : T.extras}`];
+    if (dinero) partes.push(`${dinero} € ${T.efectivo}`);
+    if (aConsultar) partes.push(`${aConsultar} ${T.aConsultar}`);
+    barra.textContent = partes.join(' · ');
+    barra.hidden = !elegidos.length;
+  },
+
   // Avisos de los extras marcados (p. ej. mascota: confirmarlo por WhatsApp).
   pintarAvisosExtras() {
     const l = Idioma.actual;
+    this.pintarBarraExtras();
     const marcados = $$('#extras input:checked')
       .map(i => EXTRAS.find(x => x.id === i.value))
       .filter(x => x && x.aviso);
