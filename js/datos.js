@@ -289,18 +289,18 @@ const SALIDAS = [
 const EVENTOS = [
   {
     id: 'legion-2027',
-    precioPersona: 150,
-    horario: { inicio: '08:30', fin: '12:30' },
+    precioPersona: 180,
+    horario: { inicio: '09:00', fin: '11:30' },
     fecha: '2027-03-25',
     provisional: false,
     fotos: ['imagenes/legion_1.jpg', 'imagenes/legion_2.jpg', 'imagenes/legion_3.jpg', 'imagenes/legion_4.jpg', 'imagenes/legion_5.jpg', 'imagenes/legion_6.jpg'],
     es: {
-      duracion: '4 horas',
+      duracion: '2,5 horas',
       nombre: 'Desembarco de la Legión',
       texto: 'Jueves Santo. Vemos desde el agua la llegada del buque al puerto de Málaga, siempre fuera de la zona que acote Capitanía Marítima ese día.'
     },
     en: {
-      duracion: '4 hours',
+      duracion: '2.5 hours',
       nombre: 'Spanish Legion landing',
       texto: 'Maundy Thursday. We watch the ship arrive at Málaga port from the water, outside whatever area the Harbour Master closes that day.'
     }
