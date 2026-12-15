@@ -428,7 +428,6 @@ const EXTRAS = [
   { id: 'cervezas', grupo: 'comida', es: 'Pack de cervezas frías', en: 'Cold beer pack' },
   { id: 'cava', grupo: 'comida', es: 'Botella de cava con copas y hielo', en: 'Bottle of cava with glasses and ice' },
   { id: 'tardeo', grupo: 'comida', es: 'Pack tardeo (vino blanco, quesos, embutidos y picos)', en: 'Afternoon pack (white wine, cheese, cured meats and breadsticks)' },
-  { id: 'helado', grupo: 'comida', es: 'Helado artesano malagueño (1 litro)', en: 'Artisan Málaga ice cream (1 litre)' },
   { id: 'quesos', grupo: 'comida', es: 'Tabla de quesos e ibéricos', en: 'Cheese and Iberian ham board' },
   { id: 'menu', grupo: 'comida', es: 'Menú andaluz', en: 'Andalusian food box' },
   { id: 'decoracion', grupo: 'fiesta', es: 'Decoración de celebración (globos y guirnalda)', en: 'Party decoration (balloons and banner)' },
