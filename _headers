@@ -1,0 +1,29 @@
+# Cabeceras para Netlify y Cloudflare Pages (se aplican solas al publicar la carpeta web).
+/*
+  X-Content-Type-Options: nosniff
+  X-Frame-Options: SAMEORIGIN
+  Referrer-Policy: strict-origin-when-cross-origin
+  Permissions-Policy: camera=(), microphone=(), geolocation=()
+
+/imagenes/*
+  Cache-Control: public, max-age=604800
+
+/panel.html
+  X-Robots-Tag: noindex
+
+/guia.html
+  X-Robots-Tag: noindex
+
+/tu-salida.html
+  X-Robots-Tag: noindex
+  Referrer-Policy: no-referrer
+
+/pago-exito.html
+  X-Robots-Tag: noindex
+  Referrer-Policy: no-referrer
+
+/js/*
+  Cache-Control: public, max-age=0, must-revalidate
+
+/styles.css
+  Cache-Control: public, max-age=0, must-revalidate

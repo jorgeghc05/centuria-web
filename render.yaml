@@ -1,0 +1,40 @@
+services:
+  - type: web
+    name: centuria-web
+    runtime: static
+    buildCommand: echo "Sin build, solo archivos estaticos"
+    staticPublishPath: .
+    headers:
+      - path: /*
+        name: X-Content-Type-Options
+        value: nosniff
+      - path: /*
+        name: X-Frame-Options
+        value: SAMEORIGIN
+      - path: /*
+        name: Referrer-Policy
+        value: strict-origin-when-cross-origin
+      - path: /*
+        name: Permissions-Policy
+        value: camera=(), microphone=(), geolocation=()
+      - path: /imagenes/*
+        name: Cache-Control
+        value: public, max-age=604800
+      - path: /panel.html
+        name: X-Robots-Tag
+        value: noindex
+      - path: /guia.html
+        name: X-Robots-Tag
+        value: noindex
+      - path: /tu-salida.html
+        name: X-Robots-Tag
+        value: noindex
+      - path: /tu-salida.html
+        name: Referrer-Policy
+        value: no-referrer
+      - path: /pago-exito.html
+        name: X-Robots-Tag
+        value: noindex
+      - path: /pago-exito.html
+        name: Referrer-Policy
+        value: no-referrer
