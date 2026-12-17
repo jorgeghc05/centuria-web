@@ -104,8 +104,8 @@ const EN = {
   foto22: 'Moored at El Candado',
 
   // Reservar
-  reservarTitulo: 'Book',
-  reservarLead: 'The calendar shows the skipper’s free time, in slots: morning (10:00 to 14:00) and afternoon (16:00 to 20:00). You book by paying a €50 deposit per booking (€20 per person on special dates); the rest is paid in cash on the day.',
+  reservarTitulo: 'Book your sea experience',
+  reservarLead: 'Check our availability calendar and choose the date and time that best suit your plans. There are two slots: morning (10:00 to 14:00) and afternoon (16:00 to 20:00). You book by paying a €50 deposit per booking (€20 per person on special dates); the rest is paid in cash on the day.',
   paso1: '<strong>Choose a trip</strong>',
   paso2: '<strong>Choose day and time</strong>',
   paso3: '<strong>Pay the deposit</strong>',
