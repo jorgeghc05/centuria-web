@@ -58,6 +58,7 @@ const EN = {
   barcoTitulo: 'The boat and the skipper',
   barcoLead: 'Centuria is not part of a rental fleet. She is the skipper’s own boat, restored in 2024, moored all year at El Candado and skippered by him on every trip.',
   patronTitulo: 'Your skipper',
+  pieCredito: 'Web design and development by Jorge García de Herrera · <a href="mailto:jorgeghc05@gmail.com">jorgeghc05@gmail.com</a>',
   patronTexto1: 'The skipper has known this coast for years: where to shelter when the easterly blows, which coves fill up in August and when the sun sets behind Málaga in each season.',
   cred1t: 'Qualification',
   cred1d: 'Yacht captain (Capitán de Yate) and PPER (professional recreational craft skipper)',
