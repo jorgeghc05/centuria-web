@@ -2550,3 +2550,9 @@ html.sin-scroll { overflow: hidden; }
 .page-head h1 { font-family: var(--font-display); font-style: italic; font-weight: 800; font-stretch: 112%; letter-spacing: -.015em; line-height: 1.02; max-width: 20ch; text-wrap: balance; }
 .page-head .lead { font-size: clamp(1.05rem, 1.6vw, 1.25rem); color: rgba(255,255,255,.78); }
 .tb-chips b .tb-desde { font-style: normal; font-weight: 500; font-size: .6em; letter-spacing: .02em; opacity: .75; margin-right: 2px; font-family: var(--font-sans); }
+
+/* Crédito de la web: una línea, centrada, abajo del todo */
+.foot-credito { text-align: center; padding-top: 28px; padding-bottom: 28px; margin-top: 8px; border-top: 1px solid rgba(255,255,255,.1); }
+.foot-credito p { margin: 0; font-size: .875rem; color: rgba(255,255,255,.6); }
+.foot-credito a { color: rgba(255,255,255,.85); text-decoration: underline; text-underline-offset: 3px; }
+.foot-credito a:hover { color: #fff; }
