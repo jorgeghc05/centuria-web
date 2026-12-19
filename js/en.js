@@ -171,8 +171,8 @@ const EN = {
   // Portada (versión formal)
   heroKicker2: 'Private skippered charter · Málaga',
   heroLema: '<span aria-hidden="true"></span>Live the experience<span class="lema-der" aria-hidden="true"></span>',
-  heroTexto2: 'A private boat with its owner as skipper, a licensed Yacht Captain. One group per trip, up to eight guests, from Puerto Deportivo El Candado.',
-  heroBoton2: 'Check availability',
+  heroTexto2: 'Private boat with its owner as skipper, a licensed Yacht Captain. One group per trip, up to 8 guests, from El Candado.',
+  heroBoton2: 'See free dates',
   heroSalidas: 'See trips',
   kpi1: '<strong>8 guests</strong> per trip, plus the skipper',
   kpi2: '<strong>From €275</strong> VAT and fuel included',
