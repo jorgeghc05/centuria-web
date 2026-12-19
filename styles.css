@@ -2601,3 +2601,11 @@ html.sin-scroll { overflow: hidden; }
   .page-head h1 { font-size: clamp(2rem, 9.5vw, 2.6rem); }
   .page-head .lead { font-size: 1rem; line-height: 1.5; }
 }
+
+/* Pasos de reserva: los tres en una sola fila en móvil */
+@media (max-width: 720px) {
+  .steps { display: grid !important; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; }
+  .steps li { flex-direction: column; align-items: center; justify-content: flex-start; text-align: center; gap: 6px; padding: 12px 6px; border-radius: 16px; font-size: .8125rem; line-height: 1.25; }
+  .steps li::before { margin: 0; }
+  .steps strong { font-size: .875rem; }
+}

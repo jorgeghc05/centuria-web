@@ -65,7 +65,7 @@
     .intro p { margin: 0; color: var(--tenue); font-size: 17px; }
 
     .rejilla { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr); gap: 36px; align-items: start; }
-    @media (max-width: 860px) { .rejilla { grid-template-columns: 1fr; } .vista { order: -1; } }
+    @media (max-width: 860px) { .rejilla { grid-template-columns: 1fr; } .vista { order: -1; position: static; top: auto; } }
 
     form { background: var(--papel); border: 1px solid var(--borde); border-radius: var(--radio); padding: 24px; }
     fieldset { border: 0; padding: 0; margin: 0 0 20px; }
