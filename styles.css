@@ -2593,3 +2593,11 @@ html.sin-scroll { overflow: hidden; }
   .foot-credito { padding-bottom: 20px; }
 }
 .barra-wa .ico { stroke: none; fill: currentColor; }
+
+/* Esquinas limpias de la cabecera en iPhone/Safari (el fondo difuminado se salía del radio) */
+.page-head { clip-path: inset(0 round 30px); -webkit-clip-path: inset(0 round 30px); contain: paint; transform: translateZ(0); -webkit-mask-image: -webkit-radial-gradient(white, black); }
+@media (max-width: 720px) {
+  .page-head { border-radius: 24px; clip-path: inset(0 round 24px); -webkit-clip-path: inset(0 round 24px); padding-top: 56px !important; padding-bottom: 36px !important; }
+  .page-head h1 { font-size: clamp(2rem, 9.5vw, 2.6rem); }
+  .page-head .lead { font-size: 1rem; line-height: 1.5; }
+}
