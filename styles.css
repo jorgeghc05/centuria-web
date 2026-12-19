@@ -2556,3 +2556,39 @@ html.sin-scroll { overflow: hidden; }
 .foot-credito p { margin: 0; font-size: .875rem; color: rgba(255,255,255,.6); }
 .foot-credito a { color: rgba(255,255,255,.85); text-decoration: underline; text-underline-offset: 3px; }
 .foot-credito a:hover { color: #fff; }
+
+/* ===== Móvil: más directo y funcional ===== */
+.barra-movil { display: none; }
+@media (max-width: 720px) {
+  body { padding-bottom: 76px; }
+  .wa-float { display: none !important; }
+  .barra-movil {
+    display: flex; gap: 8px; position: fixed; left: 0; right: 0; bottom: 0; z-index: 60;
+    padding: 10px 12px calc(10px + env(safe-area-inset-bottom));
+    background: rgba(255,255,255,.86); -webkit-backdrop-filter: blur(14px); backdrop-filter: blur(14px);
+    border-top: 1px solid rgba(0,0,0,.08);
+  }
+  .barra-movil .btn { flex: 1; height: 52px; border-radius: 14px; font-size: 1rem; }
+  .barra-wa { flex: 0 0 56px; height: 52px; border-radius: 14px; background: #1faa59; color: #fff; display: grid; place-items: center; }
+  .barra-wa .ico { width: 26px; height: 26px; }
+  /* portada */
+  .hero .actions { flex-direction: row; flex-wrap: nowrap; gap: 8px; }
+  .hero .actions .btn { width: auto; flex: 1 1 0; height: 50px; padding-inline: 10px; }
+  .hero .actions .btn:first-child { flex: 1.3 1 0; }
+  .hero-copy p { margin-bottom: 16px; }
+  /* menos aire entre secciones */
+  .block { padding: 52px 0; }
+  /* tarifas y ocasiones: tarjetas que se deslizan */
+  .tarifas { display: flex; gap: 10px; overflow-x: auto; scroll-snap-type: x mandatory; margin: 0 -16px; padding: 4px 16px 10px; -webkit-overflow-scrolling: touch; scrollbar-width: none; }
+  .tarifas::-webkit-scrollbar { display: none; }
+  .tarifas > div { flex: 0 0 78%; scroll-snap-align: start; display: block; border: 1px solid var(--border); border-radius: 16px; padding: 16px; background: #fff; }
+  .tarifas dt { padding: 0 0 6px; }
+  .ocasiones ul { flex-wrap: nowrap; overflow-x: auto; margin: 0 -16px; padding: 4px 16px 10px; scrollbar-width: none; }
+  .ocasiones ul::-webkit-scrollbar { display: none; }
+  .ocasiones a { white-space: nowrap; }
+  /* pie más compacto y táctil */
+  .foot-cols { grid-template-columns: 1fr 1fr; gap: 6px 16px; }
+  .foot-cols > div:first-child { grid-column: 1 / -1; }
+  .foot ul li a { display: inline-block; padding: 8px 0; }
+  .foot-credito { padding-bottom: 20px; }
+}
