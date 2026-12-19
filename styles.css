@@ -2592,3 +2592,4 @@ html.sin-scroll { overflow: hidden; }
   .foot ul li a { display: inline-block; padding: 8px 0; }
   .foot-credito { padding-bottom: 20px; }
 }
+.barra-wa .ico { stroke: none; fill: currentColor; }
