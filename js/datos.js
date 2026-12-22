@@ -55,7 +55,7 @@ const SALIDAS = [
   {
     id: 'paseo',
     precio: 465,
-    fotos: ['imagenes/paseo_centuria_atardecer.jpg', 'imagenes/clientes_grupo_despedida.jpg', 'imagenes/clientes_paddle_flotador.jpg', 'imagenes/clientes_chicas_flotador2.jpg', 'imagenes/centuria_bocana.jpg', 'imagenes/paseo_bano_acantilado.jpg'],
+    fotos: ['imagenes/paseo_centuria_atardecer.jpg', 'imagenes/paseo_perro_proa.jpg', 'imagenes/paseo_perro_chaleco.jpg', 'imagenes/paseo_grupo_amigas.jpg', 'imagenes/clientes_grupo_despedida.jpg', 'imagenes/clientes_paddle_flotador.jpg', 'imagenes/clientes_chicas_flotador2.jpg', 'imagenes/clientes_rosco.jpg', 'imagenes/paseo_salto_mortal.mp4', 'imagenes/centuria_bocana.jpg', 'imagenes/paseo_bano_acantilado.jpg'],
     horas: 4,
     modo: 'turno',
     turnos: ['manana', 'tarde'],
@@ -106,7 +106,7 @@ const SALIDAS = [
   {
     id: 'celebracion',
     precio: 465,
-    fotos: ['imagenes/celebracion_sombreros.jpg', 'imagenes/celebracion_despedida.jpg', 'imagenes/celebracion_copas_cuatro.jpg', 'imagenes/celebracion_amigas_sol.jpg', 'imagenes/celebracion_cumple.jpg', 'imagenes/celebracion_pareja_copas2.jpg', 'imagenes/clientes_fiesta_grupo.jpg', 'imagenes/clientes_cava.jpg', 'imagenes/clientes_grupo_hawaiana.jpg', 'imagenes/clientes_rosco.jpg'],
+    fotos: ['imagenes/celebracion_sombreros.jpg', 'imagenes/celebracion_despedida.jpg', 'imagenes/celebracion_copas_cuatro.jpg', 'imagenes/celebracion_amigas_sol.jpg', 'imagenes/celebracion_cumple.jpg', 'imagenes/celebracion_pareja_copas2.jpg', 'imagenes/clientes_fiesta_grupo.jpg', 'imagenes/clientes_cava.jpg', 'imagenes/clientes_grupo_hawaiana.jpg', 'imagenes/celebracion_proa_centuria.jpg', 'imagenes/celebracion_picnic_proa.jpg', 'imagenes/celebracion_salto.mp4'],
     horas: 4,
     modo: 'turno',
     turnos: ['manana', 'tarde'],
@@ -331,7 +331,7 @@ const EVENTOS = [
     horario: { inicio: '19:00', fin: '22:00' },
     fecha: '2027-07-16',
     provisional: false,
-    fotos: ['imagenes/virgen_carmen.mp4'],
+    fotos: ['imagenes/virgen_carmen.mp4', 'imagenes/virgen_carmen_2.jpg'],
     es: {
       duracion: '3 horas',
       nombre: 'Virgen del Carmen',
