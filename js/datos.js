@@ -55,7 +55,7 @@ const SALIDAS = [
   {
     id: 'paseo',
     precio: 465,
-    fotos: ['imagenes/paseo_centuria_atardecer.jpg', 'imagenes/paseo_perro_proa.jpg', 'imagenes/paseo_perro_chaleco.jpg', 'imagenes/paseo_grupo_amigas.jpg', 'imagenes/clientes_grupo_despedida.jpg', 'imagenes/clientes_paddle_flotador.jpg', 'imagenes/clientes_chicas_flotador2.jpg', 'imagenes/clientes_rosco.jpg', 'imagenes/paseo_salto_mortal.mp4', 'imagenes/centuria_bocana.jpg', 'imagenes/paseo_bano_acantilado.jpg'],
+    fotos: ['imagenes/paseo_centuria_atardecer.jpg', 'imagenes/paseo_grupo_amigas.jpg', 'imagenes/clientes_grupo_despedida.jpg', 'imagenes/clientes_paddle_flotador.jpg', 'imagenes/clientes_chicas_flotador2.jpg', 'imagenes/paseo_perro_proa.jpg', 'imagenes/clientes_rosco.jpg', 'imagenes/paseo_salto_mortal.mp4', 'imagenes/centuria_bocana.jpg', 'imagenes/paseo_salto_amigas.mp4', 'imagenes/paseo_perro_chaleco.jpg', 'imagenes/paseo_bano_acantilado.jpg'],
     horas: 4,
     modo: 'turno',
     turnos: ['manana', 'tarde'],
@@ -106,7 +106,7 @@ const SALIDAS = [
   {
     id: 'celebracion',
     precio: 465,
-    fotos: ['imagenes/celebracion_sombreros.jpg', 'imagenes/celebracion_despedida.jpg', 'imagenes/celebracion_copas_cuatro.jpg', 'imagenes/celebracion_amigas_sol.jpg', 'imagenes/celebracion_cumple.jpg', 'imagenes/celebracion_pareja_copas2.jpg', 'imagenes/clientes_fiesta_grupo.jpg', 'imagenes/clientes_cava.jpg', 'imagenes/clientes_grupo_hawaiana.jpg', 'imagenes/celebracion_picnic_proa.jpg', 'imagenes/celebracion_salto.mp4'],
+    fotos: ['imagenes/celebracion_sombreros.jpg', 'imagenes/celebracion_despedida.jpg', 'imagenes/celebracion_copas_cuatro.jpg', 'imagenes/celebracion_amigas_sol.jpg', 'imagenes/celebracion_cumple.jpg', 'imagenes/celebracion_megafono.mp4', 'imagenes/celebracion_pareja_copas2.jpg', 'imagenes/clientes_fiesta_grupo.jpg', 'imagenes/clientes_cava.jpg', 'imagenes/clientes_grupo_hawaiana.jpg', 'imagenes/celebracion_picnic_proa.jpg', 'imagenes/celebracion_salto.mp4'],
     horas: 4,
     modo: 'turno',
     turnos: ['manana', 'tarde'],
@@ -218,7 +218,7 @@ const SALIDAS = [
   {
     id: 'atardecer',
     precio: 385,
-    fotos: ['imagenes/atardecer_naranja.jpg', 'imagenes/atardecer_bandera.jpg', 'imagenes/atardecer_portada_recta.jpg', 'imagenes/atardecer_mar.jpg'],
+    fotos: ['imagenes/atardecer_naranja.jpg', 'imagenes/atardecer_chica_proa.jpg', 'imagenes/atardecer_bandera.jpg', 'imagenes/atardecer_portada_recta.jpg', 'imagenes/atardecer_mar.jpg'],
     horas: 3,
     modo: 'sol',
     es: {
