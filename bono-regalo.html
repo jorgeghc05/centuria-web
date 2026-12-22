@@ -573,7 +573,7 @@
       </div>
 
       <div class="field">
-        <label for="inIssueDate">Fecha de emisión (Calcula +6 meses)</label>
+        <label for="inIssueDate">Fecha de emisión (Calcula +12 meses)</label>
         <input type="date" id="inIssueDate"/>
       </div>
 
@@ -671,7 +671,7 @@
 
             <div class="redeem-footer">
               <span id="vRedeemText">
-                <strong>¿Cómo canjear tu regalo?</strong> Escríbenos por WhatsApp indicando tu código de localizador para elegir fecha de salida junto al patrón. Bono válido durante 6 meses desde su emisión.
+                <strong>¿Cómo canjear tu regalo?</strong> Escríbenos por WhatsApp indicando tu código de localizador para elegir fecha de salida junto al patrón. Bono válido durante 12 meses desde su emisión.
               </span>
               <div class="redeem-contact">
                 ✆ +34 687 549 223
@@ -752,7 +752,7 @@
         expiryLabel: 'CADUCIDAD (6 MESES)',
         modalLabel: 'MODALIDAD',
         modalValue: 'Fecha abierta (bajo reserva)',
-        redeemText: '<strong>¿Cómo canjear tu regalo?</strong> Escríbenos por WhatsApp indicando tu código de localizador para elegir fecha de salida junto al patrón. Bono válido durante 6 meses desde su emisión.',
+        redeemText: '<strong>¿Cómo canjear tu regalo?</strong> Escríbenos por WhatsApp indicando tu código de localizador para elegir fecha de salida junto al patrón. Bono válido durante 12 meses desde su emisión.',
         paxFormat: n => `👥 Hasta ${n} ${n === 1 ? 'persona' : 'personas'} (Barco 100% privado)`
       },
       en: {
@@ -772,7 +772,7 @@
         expiryLabel: 'EXPIRY DATE (6 MONTHS)',
         modalLabel: 'BOOKING TYPE',
         modalValue: 'Open date (subject to availability)',
-        redeemText: '<strong>How to redeem your gift:</strong> Message us on WhatsApp quoting your voucher code to pick your sailing date with the captain. Valid for 6 months from the issue date.',
+        redeemText: '<strong>How to redeem your gift:</strong> Message us on WhatsApp quoting your voucher code to pick your sailing date with the captain. Valid for 12 months from the issue date.',
         paxFormat: n => `👥 Up to ${n} ${n === 1 ? 'guest' : 'guests'} (100% private boat)`
       }
     };
@@ -827,12 +827,12 @@
       // Imagen de fondo según experiencia
       $('voucherBg').style.backgroundImage = `url('${expData.img}')`;
 
-      // Cálculo automático de +6 meses desde la fecha de emisión
+      // Cálculo automático de +12 meses desde la fecha de emisión
       const rawDate = $('inIssueDate').value;
       if (rawDate) {
         const [y, m, d] = rawDate.split('-').map(Number);
         const issueDate = new Date(y, m - 1, d);
-        const expiryDate = new Date(y, m - 1 + 6, d);
+        const expiryDate = new Date(y, m - 1 + 12, d);
         $('outIssueDate').textContent = formatVoucherDate(issueDate);$('outExpiryDate').textContent = formatVoucherDate(expiryDate);
       }
     }
