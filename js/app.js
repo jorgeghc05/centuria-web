@@ -187,7 +187,7 @@ function htmlCarrusel(fotos, alt, { grande = false } = {}) {
   const imgs = fotos
     .map((f, i) => /\.mp4$/i.test(f)
       ? `<video autoplay muted loop playsinline draggable="false" aria-label="${escapar(alt)}${fotos.length > 1 ? ` (${i + 1}/${fotos.length})` : ''}"><source src="${f}" type="video/mp4"></video>`
-      : `<img src="${f}" alt="${escapar(alt)}${fotos.length > 1 ? ` (${i + 1}/${fotos.length})` : ''}" loading="${i === 0 && !grande ? 'eager' : 'lazy'}" decoding="async" draggable="false">`)
+      : `<img${/_entera\./.test(f) ? ' class="entera"' : ''} src="${f}" alt="${escapar(alt)}${fotos.length > 1 ? ` (${i + 1}/${fotos.length})` : ''}" loading="${i === 0 && !grande ? 'eager' : 'lazy'}" decoding="async" draggable="false">`)
     .join('');
   if (fotos.length < 2) return `<div class="carrusel${grande ? ' carrusel--grande' : ''}"><div class="carrusel-pista">${imgs}</div></div>`;
   const puntos = fotos.map((_, i) => `<button type="button" aria-label="${Idioma.t('foto', i + 1)}"${i === 0 ? ' aria-current="true"' : ''}></button>`).join('');

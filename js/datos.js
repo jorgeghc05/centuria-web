@@ -106,7 +106,7 @@ const SALIDAS = [
   {
     id: 'celebracion',
     precio: 465,
-    fotos: ['imagenes/celebracion_sombreros.jpg', 'imagenes/celebracion_despedida.jpg', 'imagenes/celebracion_copas_cuatro.jpg', 'imagenes/celebracion_amigas_sol.jpg', 'imagenes/celebracion_cumple.jpg', 'imagenes/celebracion_pareja_copas2.jpg', 'imagenes/clientes_fiesta_grupo.jpg', 'imagenes/clientes_cava.jpg', 'imagenes/clientes_grupo_hawaiana.jpg', 'imagenes/celebracion_proa_centuria.jpg', 'imagenes/celebracion_picnic_proa.jpg', 'imagenes/celebracion_salto.mp4'],
+    fotos: ['imagenes/celebracion_sombreros.jpg', 'imagenes/celebracion_despedida.jpg', 'imagenes/celebracion_copas_cuatro.jpg', 'imagenes/celebracion_amigas_sol.jpg', 'imagenes/celebracion_cumple.jpg', 'imagenes/celebracion_pareja_copas2.jpg', 'imagenes/clientes_fiesta_grupo.jpg', 'imagenes/clientes_cava.jpg', 'imagenes/clientes_grupo_hawaiana.jpg', 'imagenes/celebracion_picnic_proa.jpg', 'imagenes/celebracion_salto.mp4'],
     horas: 4,
     modo: 'turno',
     turnos: ['manana', 'tarde'],
@@ -331,7 +331,7 @@ const EVENTOS = [
     horario: { inicio: '19:00', fin: '22:00' },
     fecha: '2027-07-16',
     provisional: false,
-    fotos: ['imagenes/virgen_carmen.mp4', 'imagenes/virgen_carmen_2.jpg'],
+    fotos: ['imagenes/virgen_carmen.mp4', 'imagenes/virgen_carmen_entera.jpg'],
     es: {
       duracion: '3 horas',
       nombre: 'Virgen del Carmen',

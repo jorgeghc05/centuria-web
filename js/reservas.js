@@ -260,7 +260,7 @@ const Reservas = {
     const hoy = hoyISO();
     const actual = sel.value;
     const abierto = EVENTOS.some(e => e.id === actual) || Boolean(caja.querySelector('details[open]'));
-    const imagen = s => (s.fotos || []).find(f => /\.(jpe?g|png|webp)$/i.test(f)) || '';
+    const imagen = s => (s.fotos || []).find(f => /\.(jpe?g|png|webp)$/i.test(f) && !/_entera\./.test(f)) || '';
     const padres = SALIDAS.filter(s => !s.grupo);
     const variantes = p => [p, ...SALIDAS.filter(v => v.grupo === p.id)].sort((a, b) => a.horas - b.horas);
     const padreDe = id => {
