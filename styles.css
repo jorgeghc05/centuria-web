@@ -218,6 +218,8 @@ strong { font-weight: 600; }
 
 .senda-azul { display: flex; align-items: center; }
 .senda-azul img { display: block; height: 34px; width: auto; }
+.ecodive-logo { display: flex; align-items: center; margin-left: 6px; }
+.ecodive-logo img { display: block; height: 46px; width: 46px; object-fit: contain; }
 .lang {
   display: flex; gap: 2px; padding: 3px;
   background: var(--bg); border: 1px solid var(--n-200);
@@ -1481,7 +1483,7 @@ html.sin-scroll { overflow: hidden; }
   .top .wrap { gap: 10px; height: 60px; }
   .menu-btn { display: block; }
   .lang { margin-left: auto; }
-  .senda-azul { display: none; }
+  .senda-azul, .ecodive-logo { display: none; }
   .lang button span, .lang a span { display: none; }
   .lang button, .lang a { padding: 5px 7px; }
   .nav {
@@ -2614,3 +2616,8 @@ html.sin-scroll { overflow: hidden; }
   .steps li::before { margin: 0; }
   .steps strong { font-size: .875rem; }
 }
+
+
+/* Logo de Eco&Dive junto al de la Senda Azul: el menú no se parte en dos líneas */
+.nav a { white-space: nowrap; }
+@media (max-width: 1240px) { .ecodive-logo { display: none; } }
