@@ -556,6 +556,8 @@ html[lang='en'] .trip-price::after { content: 'per trip'; }
   overscroll-behavior-x: contain;
 }
 .carrusel-pista::-webkit-scrollbar { display: none; }
+.plan-colab { margin-top: 10px; opacity: .7; }
+.plan-colab a { text-decoration: underline; text-underline-offset: 2px; }
 .carrusel-pista img.entera { object-fit: contain; background: #0a2036; }
 .carrusel-pista:focus-visible { outline: 2px solid var(--accent); outline-offset: -2px; }
 .carrusel-pista img, .carrusel-pista video { flex: 0 0 100%; width: 100%; height: 100%; object-fit: cover; scroll-snap-align: start; user-select: none; background: #000; }
