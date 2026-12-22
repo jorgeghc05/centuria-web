@@ -2621,3 +2621,7 @@ html.sin-scroll { overflow: hidden; }
 /* Logo de Eco&Dive junto al de la Senda Azul: el menú no se parte en dos líneas */
 .nav a { white-space: nowrap; }
 @media (max-width: 1240px) { .ecodive-logo { display: none; } }
+
+/* Más aire entre el nombre y el menú */
+.top .brand { margin-right: 8px; }
+@media (min-width: 1420px) { .top .brand { margin-right: 28px; } }
