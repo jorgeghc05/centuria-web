@@ -1,8 +1,9 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-  <meta charset="UTF-8">
+  <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0a2036">
   <title>Bono regalo: regala una salida en barco en Málaga · Centuria</title>
   <meta name="description" content="Regala una salida privada en barco con patrón desde El Candado, Málaga. Lo pagas online y lo recibes al momento para imprimir o enviar. Fecha abierta, válido 12 meses.">
   <link rel="canonical" href="https://centuriaseaadventure.com/regalo.html">
@@ -11,540 +12,232 @@
   <meta property="og:title" content="Bono regalo: regala una salida en barco en Málaga · Centuria">
   <meta property="og:description" content="Regala una salida privada en barco con patrón desde El Candado, Málaga. Lo pagas online y lo recibes al momento para imprimir o enviar. Fecha abierta, válido 12 meses.">
   <meta property="og:url" content="https://centuriaseaadventure.com/regalo.html">
-  <meta property="og:image" content="https://centuriaseaadventure.com/imagenes/centuria_mar.jpg">
+  <meta property="og:image" content="https://centuriaseaadventure.com/imagenes/og-centuria.jpg">
   <meta property="og:locale" content="es_ES">
   <meta property="og:locale:alternate" content="en_GB">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="theme-color" content="#0a2036">
+  <link rel="icon" href="imagenes/logo-centuria.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wdth,wght@0,62..125,400..900;1,62..125,400..900&family=Geist:wght@300..800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wdth,wght@0,62..125,400..900;1,62..125,400..900&family=Geist:wght@300..800&family=Geist+Mono:wght@400..600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css?v=2612221211">
   <style>
-    :root {
-      --mar: #0a2036;
-      --mar-2: #0c5c98;
-      --espuma: #faf8f2;
-      --papel: #ffffff;
-      --arena: #e5e5e5;
-      --tinta: #171717;
-      --tenue: #737373;
-      --acento: #1072b8;
-      --acento-2: #0c5c98;
-      --ok: #18794e;
-      --borde: #dcdcdc;
-      --radio: 14px;
-      --serif: 'Archivo', 'Geist', system-ui, sans-serif;
-      --sans: 'Geist', 'Inter', system-ui, -apple-system, sans-serif;
-    }
-    * { box-sizing: border-box; }
-    html { -webkit-text-size-adjust: 100%; }
-    body { margin: 0; background: var(--espuma); color: var(--tinta); font: 16px/1.6 var(--sans); }
-    a { color: var(--mar-2); }
-    img { max-width: 100%; display: block; }
-
-    .cab { background: var(--mar); color: #fff; }
-    .cab .dentro { max-width: 1120px; margin: 0 auto; padding: 14px 20px; display: flex; align-items: center; gap: 20px; justify-content: space-between; }
-    .marca { display: flex; align-items: center; gap: 10px; color: #fff; text-decoration: none; font-family: var(--serif); font-size: 20px; letter-spacing: .04em; }
-    .marca img { width: 34px; height: 34px; object-fit: contain; }
-    .cab nav { display: flex; gap: 18px; flex-wrap: wrap; }
-    .cab nav a { color: #d7e6eb; text-decoration: none; font-size: 15px; }
-    .cab nav a:hover, .cab nav a[aria-current] { color: #fff; }
-    .idiomas { display: flex; gap: 4px; }
-    @media (max-width: 760px) {
-      .cab .dentro { flex-wrap: wrap; gap: 10px 16px; }
-      .cab nav { order: 3; width: 100%; flex-wrap: nowrap; overflow-x: auto; gap: 16px; padding-bottom: 2px; }
-      .cab nav a { white-space: nowrap; }
-    }
-    .idiomas button { background: transparent; border: 1px solid rgba(255,255,255,.35); color: #fff; border-radius: 6px; padding: 3px 8px; font: 600 12px var(--sans); cursor: pointer; }
-    .idiomas button[aria-pressed="true"] { background: #fff; color: var(--mar); }
-
-    main { max-width: 1120px; margin: 0 auto; padding: 36px 20px 64px; }
-    .intro { max-width: 640px; margin-bottom: 28px; }
-    .eyebrow { font-size: 13px; letter-spacing: .14em; text-transform: uppercase; color: var(--acento); font-weight: 700; }
-    h1, .titulo-listo { font-family: var(--serif); font-weight: 600; font-size: clamp(30px, 5vw, 44px); line-height: 1.1; margin: 6px 0 12px; color: var(--mar); }
-    .intro p { margin: 0; color: var(--tenue); font-size: 17px; }
-
-    .rejilla { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr); gap: 36px; align-items: start; }
-    @media (max-width: 860px) { .rejilla { grid-template-columns: 1fr; } .vista { order: -1; position: static; top: auto; } }
-
-    form { background: var(--papel); border: 1px solid var(--borde); border-radius: var(--radio); padding: 24px; }
-    fieldset { border: 0; padding: 0; margin: 0 0 20px; }
-    legend, label.tit { font-weight: 700; font-size: 15px; margin-bottom: 8px; display: block; color: var(--mar); }
-    .salidas { display: grid; gap: 8px; }
-    .salida { display: flex; align-items: center; gap: 12px; border: 1px solid var(--borde); border-radius: 10px; padding: 11px 14px; cursor: pointer; background: #fff; }
-    .salida:hover { border-color: var(--mar-2); }
-    .salida input { accent-color: var(--mar); width: 18px; height: 18px; margin: 0; flex: none; }
-    .salida .nom { flex: 1; min-width: 0; }
-    .salida .nom small { display: block; color: var(--tenue); font-size: 13px; }
-    .salida .pre { font-weight: 700; white-space: nowrap; }
-    .salida:has(input:checked) { border-color: var(--mar); box-shadow: 0 0 0 2px var(--mar) inset; }
-    .campo { margin-bottom: 16px; }
-    input[type=text], textarea { width: 100%; border: 1px solid var(--borde); border-radius: 10px; padding: 11px 13px; font: 16px var(--sans); color: var(--tinta); background: #fff; }
-    input[type=text]:focus, textarea:focus, .salida:focus-within { outline: 2px solid var(--mar-2); outline-offset: 1px; }
-    textarea { resize: vertical; min-height: 76px; }
-    .ayuda { font-size: 13px; color: var(--tenue); margin-top: 4px; }
-    .dos { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
-    @media (max-width: 480px) { .dos { grid-template-columns: 1fr; } }
-    .acepto { display: flex; gap: 10px; align-items: flex-start; font-size: 14px; color: var(--tenue); margin: 4px 0 18px; }
-    .acepto input { margin-top: 4px; accent-color: var(--mar); width: 17px; height: 17px; flex: none; }
-    .incluye { list-style: none; margin: 0 0 18px; padding: 14px 16px; background: var(--espuma); border-radius: 10px; font-size: 14px; color: var(--tenue); display: grid; gap: 4px; }
-    .incluye li::before { content: '✓ '; color: var(--ok); font-weight: 700; }
-
-    .btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; border: 0; border-radius: 10px; padding: 14px 22px; font: 700 16px var(--sans); cursor: pointer; text-decoration: none; }
-    .btn.prim { background: var(--acento); color: #fff; width: 100%; }
-    .btn.prim:hover { background: var(--acento-2); }
-    .btn.prim:disabled { opacity: .6; cursor: wait; }
-    .btn.sec { background: #fff; color: var(--mar); border: 1px solid var(--borde); }
-    .btn.sec:hover { border-color: var(--mar); }
-    .aviso { padding: 12px 14px; border-radius: 10px; font-size: 15px; margin-bottom: 16px; }
-    .aviso.error { background: #fdecea; color: #8a1f11; }
-    .aviso.info { background: #e8f1f4; color: var(--mar); }
-    .pago-seguro { text-align: center; font-size: 13px; color: var(--tenue); margin: 10px 0 0; }
-
-    /* Tipografía y detalles como el resto de la web */
-    h1, .titulo-listo, .bono .para, .bono .foto .nom, .marca { font-style: italic; font-weight: 800; font-stretch: 112%; letter-spacing: -.01em; }
-    .marca { letter-spacing: .02em; }
-    .bono .foto .nom small { font-style: normal; font-stretch: 100%; }
-    .bono { border-top: 5px solid #1072b8; }
-    /* ---------- El bono ---------- */
-    .vista { position: sticky; top: 20px; }
-    @media (max-width: 860px) { .vista { position: static; top: auto; } }
-    .vista > p { font-size: 13px; color: var(--tenue); text-align: center; margin: 10px 0 0; }
-    .bono { background: var(--papel); border-radius: 18px; overflow: hidden; box-shadow: 0 18px 50px rgba(18, 48, 61, .18); display: grid; grid-template-columns: 38% 62%; min-height: 330px; border: 1px solid var(--arena); }
-    .bono .foto { background: var(--mar) url('imagenes/atardecer_penyon_cuervo.jpg') center / cover; position: relative; color: #fff; display: flex; flex-direction: column; justify-content: space-between; padding: 18px; }
-    .bono .foto::before { content: ''; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(18,48,61,.25), rgba(18,48,61,.85)); }
-    .bono .foto > * { position: relative; }
-    .bono .foto img { width: 46px; height: 46px; object-fit: contain; filter: drop-shadow(0 2px 6px rgba(0,0,0,.3)); }
-    .bono .foto .nom { font-family: var(--serif); font-size: 22px; letter-spacing: .08em; line-height: 1.1; }
-    .bono .foto .nom small { display: block; font: 500 11px var(--sans); letter-spacing: .18em; opacity: .85; margin-top: 4px; }
-    .bono .datos { padding: 22px 22px 18px; display: flex; flex-direction: column; gap: 10px; }
-    .bono .etq { font-size: 10.5px; letter-spacing: .16em; text-transform: uppercase; color: var(--acento); font-weight: 700; }
-    .bono .para { font-family: var(--serif); font-size: clamp(22px, 3.2vw, 28px); line-height: 1.15; color: var(--mar); margin: 0; word-break: break-word; }
-    .bono .que { font-weight: 700; font-size: 16px; }
-    .bono .que small { display: block; font-weight: 400; color: var(--tenue); font-size: 13px; }
-    .bono .msj { font-style: italic; color: var(--tinta); font-size: 14.5px; border-left: 3px solid var(--arena); padding-left: 10px; margin: 0; word-break: break-word; }
-    .bono .de { font-size: 13px; color: var(--tenue); margin: 0; }
-    .bono .pie { margin-top: auto; display: flex; justify-content: space-between; gap: 12px; align-items: flex-end; border-top: 1px dashed var(--borde); padding-top: 10px; }
-    .bono .pie span { display: block; font-size: 10px; letter-spacing: .14em; text-transform: uppercase; color: var(--tenue); }
-    .bono .pie strong { font-size: 15px; letter-spacing: .04em; }
-    .bono .pie strong { white-space: nowrap; }
-    .bono .codigo strong { font-family: ui-monospace, 'SFMono-Regular', Menlo, monospace; font-size: 16px; color: var(--mar); }
-    .bono .como { font-size: 12px; color: var(--tenue); margin: 0; line-height: 1.45; }
-    @media (max-width: 520px) {
-      .bono { grid-template-columns: 1fr; }
-      .bono .foto { min-height: 120px; flex-direction: row; align-items: flex-end; }
-    }
-
-    /* ---------- Tras pagar ---------- */
-    .hecho { max-width: 760px; margin: 0 auto; }
-    .hecho .ok { display: inline-grid; place-items: center; width: 54px; height: 54px; border-radius: 50%; background: #e1f4eb; color: var(--ok); font-size: 28px; margin-bottom: 8px; }
-    .acciones { display: flex; flex-wrap: wrap; gap: 10px; margin: 24px 0 10px; }
-    .acciones .btn { flex: 1 1 200px; }
-    .nota { font-size: 14px; color: var(--tenue); }
-    .cargando { padding: 60px 0; text-align: center; color: var(--tenue); }
-
-    footer { border-top: 1px solid var(--borde); padding: 22px 20px; text-align: center; font-size: 14px; color: var(--tenue); }
-    footer a { color: var(--tenue); }
+    /* Bono regalo: solo lo propio de esta página; el resto viene de styles.css */
+    .rg-resumen { position: sticky; top: 88px; display: flex; flex-direction: column; gap: 16px; padding: 22px; background: var(--bg); border-radius: var(--r-lg); box-shadow: 0 0 0 1px var(--border), var(--shadow); }
+    @media (max-width: 1000px) { .rg-resumen { position: static; } }
+    .rg-dos { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+    @media (max-width: 520px) { .rg-dos { grid-template-columns: 1fr; } }
+    .rg-ayuda { margin: 6px 0 0; font-size: 0.8125rem; color: var(--text-3); }
+    .rg-chips { list-style: none; display: flex; flex-wrap: wrap; gap: 6px; padding: 0; margin: 0; }
+    .rg-chips li { font-size: 0.8125rem; color: var(--text-2); padding: 5px 11px; border-radius: 999px; background: var(--surface-2); }
+    .rg-acepto { display: flex; gap: 10px; align-items: flex-start; margin: 0; font-size: 0.8125rem; line-height: 1.45; color: var(--text-2); cursor: pointer; }
+    .rg-acepto input { margin-top: 2px; width: 16px; height: 16px; flex: none; accent-color: var(--accent); }
+    .rg-acepto a { color: inherit; text-decoration: underline; }
+    .rg-pagar { width: 100%; height: 50px; font-size: 1rem; font-weight: 600; }
+    .rg-pagar:disabled { opacity: .6; cursor: wait; }
+    .rg-seguro { margin: 0; text-align: center; font-size: 0.8125rem; color: var(--text-3); }
+    .rg-aviso { padding: 12px 14px; border-radius: 10px; font-size: 0.9375rem; margin-bottom: 16px; }
+    .rg-aviso.error { background: #fdecea; color: #8a1f11; }
+    .rg-aviso.info { background: var(--accent-soft, #e8f1f4); color: var(--ink); }
+    .rg-hecho { max-width: 780px; margin: 0 auto; }
+    .rg-acciones { display: flex; flex-wrap: wrap; gap: 10px; margin: 24px 0 10px; }
+    .rg-acciones .btn { flex: 1 1 200px; }
+    .rg-nota { font-size: 0.875rem; color: var(--text-2); }
+    .rg-cargando { padding: 60px 0; text-align: center; color: var(--text-2); }
+    .form .code input { flex: 1; }
     [hidden] { display: none !important; }
+
+    /* El bono */
+    .rg-vista-titulo { margin: 0; }
+    .bono { background: var(--bg); border-radius: 18px; overflow: hidden; box-shadow: 0 14px 40px rgba(10, 32, 54, .16); display: grid; grid-template-columns: 36% 64%; min-height: 300px; border: 1px solid var(--border); border-top: 5px solid var(--accent); }
+    .bono .foto { background: var(--night) url('imagenes/atardecer_penyon_cuervo.jpg') center / cover; position: relative; color: #fff; display: flex; flex-direction: column; justify-content: space-between; padding: 16px; }
+    .bono .foto::before { content: ''; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(10,32,54,.25), rgba(10,32,54,.85)); }
+    .bono .foto > * { position: relative; }
+    .bono .foto img { width: 44px; height: 44px; object-fit: contain; filter: drop-shadow(0 2px 6px rgba(0,0,0,.3)); }
+    .bono .foto .nom { font-family: var(--font-display); font-style: italic; font-weight: 800; font-stretch: 112%; font-size: 1.25rem; letter-spacing: .04em; line-height: 1.1; }
+    .bono .foto .nom small { display: block; font: 500 0.625rem var(--font-sans); font-style: normal; font-stretch: 100%; letter-spacing: .16em; opacity: .85; margin-top: 4px; }
+    .bono .datos { padding: 20px 20px 16px; display: flex; flex-direction: column; gap: 9px; min-width: 0; }
+    .bono .etq { font-family: var(--font-mono); font-size: 0.625rem; letter-spacing: .12em; text-transform: uppercase; color: var(--accent-ink, var(--accent)); font-weight: 500; }
+    .bono .para { font-family: var(--font-display); font-style: italic; font-weight: 800; font-stretch: 112%; letter-spacing: -.01em; font-size: clamp(1.3rem, 2.6vw, 1.75rem); line-height: 1.15; color: var(--night); margin: 0; word-break: break-word; }
+    .bono .que { font-weight: 600; font-size: 1rem; }
+    .bono .que small { display: block; font-weight: 400; color: var(--text-2); font-size: 0.8125rem; }
+    .bono .msj { font-style: italic; color: var(--ink); font-size: 0.9rem; border-left: 3px solid var(--border-2); padding-left: 10px; margin: 0; word-break: break-word; }
+    .bono .de { font-size: 0.8125rem; color: var(--text-2); margin: 0; }
+    .bono .pie { margin-top: auto; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; align-items: flex-end; border-top: 1px dashed var(--border-2); padding-top: 10px; }
+    .bono .pie span { display: block; font-size: 0.625rem; letter-spacing: .12em; text-transform: uppercase; color: var(--text-2); }
+    .bono .pie strong { font-size: 0.875rem; }
+    .bono .codigo strong { font-family: var(--font-mono); font-size: 1rem; color: var(--night); }
+    .bono .como { font-size: 0.75rem; color: var(--text-2); margin: 0; line-height: 1.45; }
+    #bonoVista .como { display: none; }
+    @media (max-width: 520px) { .bono { grid-template-columns: 1fr; } .bono .foto { min-height: 110px; flex-direction: row; align-items: flex-end; } }
 
     @media print {
       @page { size: A4 landscape; margin: 12mm; }
       body { background: #fff; }
-      .cab, footer, .no-print, .intro, form, .acciones, .nota, .vista > p { display: none !important; }
-      main, .hecho { padding: 0; max-width: none; }
+      .top, .foot, .wa-float, .page-head, .no-print, .rg-acciones, .rg-nota { display: none !important; }
+      .block, .wrap { padding: 0 !important; max-width: none !important; background: #fff !important; border: 0 !important; }
+      .rg-hecho { max-width: none; }
       .bono { box-shadow: none; border: 1px solid #ccc; grid-template-columns: 38% 62%; min-height: 95mm; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
       .bono .foto { flex-direction: column; align-items: stretch; }
     }
   </style>
 </head>
 <body>
-  <header class="cab">
-    <div class="dentro">
-      <a class="marca" href="index.html"><img src="imagenes/logo-centuria.png" alt="">Centuria</a>
-      <nav>
-        <a href="index.html" data-t="navSalidas">Salidas</a>
-        <a href="barco.html" data-t="navBarco">El barco</a>
-        <a href="contacto.html" data-t="navDonde">Dónde estamos</a>
-        <a href="regalo.html" aria-current="page" data-t="navRegalo">Regalar</a>
-        <a href="disponibilidad.html" data-t="navReservar">Reservar</a>
+  <header class="top">
+    <div class="wrap">
+      <a class="brand" href="index.html"><img src="imagenes/logo-centuria.png" alt="" width="58" height="58"><span>Centuria</span></a>
+      <nav class="nav" id="nav">
+        <a href="index.html" data-i18n="navSalidas">Salidas</a>
+        <a href="barco.html" data-i18n="navBarco">El barco</a>
+        <a href="contacto.html" data-i18n="navContacto">Dónde estamos</a>
+        <a href="empresas.html" data-i18n="navEmpresas" class="nav-empresas">Empresas</a>
+        <a class="btn btn--small" href="disponibilidad.html" data-i18n="navReservar">Reservar</a>
+        <div class="nav-social"><a href="https://www.instagram.com/centuria_sea_adventure/" target="_blank" rel="noopener" aria-label="Instagram" title="Instagram"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.4" cy="6.6" r="0.9" fill="currentColor" stroke="none"/></svg></a><a href="https://www.facebook.com/centuriaseaadventure" target="_blank" rel="noopener" aria-label="Facebook" title="Facebook"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M14.5 21v-7h2.6l.4-3.3h-3V8.8c0-.9.3-1.6 1.6-1.6h1.6V4.3a21 21 0 0 0-2.4-.1c-2.4 0-4 1.4-4 4.1v2.4H8.6V14h2.7v7"/></svg></a><a href="https://www.tiktok.com/@centuria.sea.adventure" target="_blank" rel="noopener" aria-label="TikTok" title="TikTok"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M14 3v11.6a3.4 3.4 0 1 1-3.4-3.4"/><path d="M14 3c.4 2.7 2.3 4.6 5 4.9"/></svg></a><a href="https://www.youtube.com/@CenturiaSeaAdventure" target="_blank" rel="noopener" aria-label="YouTube" title="YouTube"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M22 12s0-3.4-.4-5a2.8 2.8 0 0 0-2-2C17.9 4.5 12 4.5 12 4.5s-5.9 0-7.6.5a2.8 2.8 0 0 0-2 2C2 8.6 2 12 2 12s0 3.4.4 5a2.8 2.8 0 0 0 2 2c1.7.5 7.6.5 7.6.5s5.9 0 7.6-.5a2.8 2.8 0 0 0 2-2c.4-1.6.4-5 .4-5Z"/><path d="m10 9.5 5 2.5-5 2.5Z"/></svg></a><a href="mailto:info@centuriaseaadventure.com" aria-label="Email: info@centuriaseaadventure.com" title="info@centuriaseaadventure.com"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3.6 6.2 8.4 6.8 8.4-6.8"/></svg></a></div>
       </nav>
-      <div class="idiomas" role="group" aria-label="Idioma">
-        <button type="button" data-idioma="es" aria-pressed="true">ES</button>
-        <button type="button" data-idioma="en" aria-pressed="false">EN</button>
+      <div class="social-top"><a href="https://www.instagram.com/centuria_sea_adventure/" target="_blank" rel="noopener" aria-label="Instagram" title="Instagram"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.4" cy="6.6" r="0.9" fill="currentColor" stroke="none"/></svg></a><a href="https://www.facebook.com/centuriaseaadventure" target="_blank" rel="noopener" aria-label="Facebook" title="Facebook"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M14.5 21v-7h2.6l.4-3.3h-3V8.8c0-.9.3-1.6 1.6-1.6h1.6V4.3a21 21 0 0 0-2.4-.1c-2.4 0-4 1.4-4 4.1v2.4H8.6V14h2.7v7"/></svg></a><a href="https://www.tiktok.com/@centuria.sea.adventure" target="_blank" rel="noopener" aria-label="TikTok" title="TikTok"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M14 3v11.6a3.4 3.4 0 1 1-3.4-3.4"/><path d="M14 3c.4 2.7 2.3 4.6 5 4.9"/></svg></a><a href="https://www.youtube.com/@CenturiaSeaAdventure" target="_blank" rel="noopener" aria-label="YouTube" title="YouTube"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M22 12s0-3.4-.4-5a2.8 2.8 0 0 0-2-2C17.9 4.5 12 4.5 12 4.5s-5.9 0-7.6.5a2.8 2.8 0 0 0-2 2C2 8.6 2 12 2 12s0 3.4.4 5a2.8 2.8 0 0 0 2 2c1.7.5 7.6.5 7.6.5s5.9 0 7.6-.5a2.8 2.8 0 0 0 2-2c.4-1.6.4-5 .4-5Z"/><path d="m10 9.5 5 2.5-5 2.5Z"/></svg></a><a href="mailto:info@centuriaseaadventure.com" aria-label="Email: info@centuriaseaadventure.com" title="info@centuriaseaadventure.com"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3.6 6.2 8.4 6.8 8.4-6.8"/></svg></a></div>
+      <a class="senda-azul" href="https://www.sendaazul.es/" target="_blank" rel="noopener" aria-label="Senda Azul, Diputación de Málaga"><img src="imagenes/logo_senda_azul_costa_del_sol.png" alt="Costa del Sol Málaga · Senda Azul" width="355" height="136" loading="lazy"></a>
+      <div class="lang" role="group" aria-label="Idioma">
+        <button type="button" data-lang="es" aria-pressed="true" aria-label="Español"><svg class="flag" viewBox="0 0 3 2" width="21" height="14" aria-hidden="true"><rect width="3" height="2" fill="#c60b1e"/><rect y=".5" width="3" height="1" fill="#ffc400"/></svg><span>ES</span></button>
+        <button type="button" data-lang="en" aria-pressed="false" aria-label="English"><svg class="flag" viewBox="0 0 60 30" width="21" height="14" aria-hidden="true"><clipPath id="gb-t"><path d="M30,15h30v15zv15h-30zh-30v-15zv-15h30z"/></clipPath><path d="M0,0v30h60v-30z" fill="#012169"/><path d="M0,0L60,30M60,0L0,30" stroke="#fff" stroke-width="6"/><path d="M0,0L60,30M60,0L0,30" clip-path="url(#gb-t)" stroke="#c8102e" stroke-width="4"/><path d="M30,0v30M0,15h60" stroke="#fff" stroke-width="10"/><path d="M30,0v30M0,15h60" stroke="#c8102e" stroke-width="6"/></svg><span>EN</span></button>
       </div>
+      <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav" data-i18n="menu">Menú</button>
     </div>
   </header>
 
   <main>
-    <!-- ===== Comprar ===== -->
-    <section id="comprar" hidden>
-      <div class="intro">
-        <span class="eyebrow" data-t="eyebrow">Bono regalo</span>
-        <h1 data-t="titulo">Regala una salida en barco</h1>
-        <p data-t="intro">Eliges la salida, lo pagas aquí y te llega el bono al momento, listo para imprimir o mandar por WhatsApp. Quien lo recibe elige el día cuando quiera en los próximos 12 meses.</p>
-      </div>
+    <div class="page-head wrap">
+      <h1 data-rg="titulo">Regala una salida en barco</h1>
+      <p class="lead" data-rg="intro">Elige la salida, paga y recibe el bono al momento. Quien lo recibe escoge el día en los próximos 12 meses.</p>
+    </div>
 
-      <div class="rejilla">
-        <form id="form" novalidate>
-          <div class="aviso info" id="avisoCancelado" hidden data-t="cancelado">Has vuelto sin pagar. No se ha cobrado nada; puedes revisar los datos y probar otra vez.</div>
-          <div class="aviso error" id="error" role="alert" hidden></div>
+    <section class="block block--paper">
+      <div class="wrap">
+        <ol class="steps">
+          <li><strong data-rg="paso1">Elige salida</strong></li>
+          <li><strong data-rg="paso2">Personalízalo</strong></li>
+          <li><strong data-rg="paso3">Paga y recíbelo</strong></li>
+        </ol>
 
-          <fieldset>
-            <legend data-t="queSalida">¿Qué salida regalas?</legend>
-            <div class="salidas" id="salidas"></div>
-          </fieldset>
+        <!-- ===== Comprar ===== -->
+        <div id="comprar" hidden>
+          <form class="booking" id="form" novalidate>
+            <div class="form">
+              <div class="rg-aviso info" id="avisoCancelado" hidden data-rg="cancelado">Has vuelto sin pagar. No se ha cobrado nada; puedes revisar los datos y probar otra vez.</div>
+              <div class="rg-aviso error" id="error" role="alert" hidden></div>
 
-          <div class="campo">
-            <label class="tit" for="para" data-t="labelPara">Para quién es</label>
-            <input type="text" id="para" maxlength="60" autocomplete="off" data-ph="phPara" placeholder="Ana y Luis">
-          </div>
-          <div class="campo">
-            <label class="tit" for="de" data-t="labelDe">De parte de</label>
-            <input type="text" id="de" maxlength="60" autocomplete="name" data-ph="phDe" placeholder="Tu nombre">
-          </div>
-          <div class="campo">
-            <label class="tit" for="mensaje" data-t="labelMensaje">Un mensaje (opcional)</label>
-            <textarea id="mensaje" maxlength="200" data-ph="phMensaje" placeholder="¡Feliz aniversario! Que lo disfrutéis."></textarea>
-            <div class="ayuda"><span id="cuenta">0</span>/200</div>
-          </div>
+              <div class="field"><div class="picker" id="picker"></div></div>
 
-          <div class="campo">
-            <label class="tit" for="codigo" data-t="labelCodigo">Código de descuento (opcional)</label>
-            <div style="display:flex;gap:8px">
-              <input type="text" id="codigo" maxlength="40" autocomplete="off" style="flex:1">
-              <button type="button" class="btn sec" id="aplicarCodigo" data-t="aplicar">Aplicar</button>
+              <div class="field rg-dos">
+                <div>
+                  <label for="para" data-rg="labelPara">Para quién es</label>
+                  <input type="text" id="para" maxlength="60" autocomplete="off" data-rg-ph="phPara" placeholder="Ana y Luis">
+                </div>
+                <div>
+                  <label for="de" data-rg="labelDe">De parte de</label>
+                  <input type="text" id="de" maxlength="60" autocomplete="name" data-rg-ph="phDe" placeholder="Tu nombre">
+                </div>
+              </div>
+
+              <div class="field">
+                <label for="mensaje" data-rg="labelMensaje">Mensaje (opcional)</label>
+                <textarea id="mensaje" maxlength="200" rows="2" style="min-height:76px" data-rg-ph="phMensaje" placeholder="¡Feliz aniversario! Que lo disfrutéis."></textarea>
+                <p class="rg-ayuda"><span id="cuenta">0</span>/200</p>
+              </div>
+
+              <div class="field" style="margin-bottom:0">
+                <label for="codigo" data-rg="labelCodigo">Código de descuento (opcional)</label>
+                <div class="code">
+                  <input type="text" id="codigo" maxlength="40" autocomplete="off">
+                  <button type="button" class="btn btn--line" id="aplicarCodigo" data-rg="aplicar">Aplicar</button>
+                </div>
+                <div class="code-msg" id="codigoMsg" aria-live="polite"></div>
+              </div>
             </div>
-            <div class="ayuda" id="codigoMsg" aria-live="polite"></div>
+
+            <aside class="rg-resumen" aria-live="polite">
+              <p class="pk-titulo rg-vista-titulo" data-rg="vistaTitulo">Así quedará tu bono</p>
+              <div id="bonoVista"></div>
+              <ul class="rg-chips">
+                <li data-rg="chip1">Hasta 8 personas con patrón</li>
+                <li data-rg="chip2">IVA, gasolina y amarre incluidos</li>
+                <li data-rg="chip3">Fecha abierta · 12 meses</li>
+              </ul>
+              <label class="rg-acepto">
+                <input type="checkbox" id="acepto">
+                <span data-rg="acepto">He leído y acepto las <a href="condiciones.html" target="_blank">condiciones</a> y la <a href="condiciones.html#privacidad" target="_blank">política de privacidad</a>.</span>
+              </label>
+              <button class="btn rg-pagar" type="submit" id="pagar"><span id="pagarTexto">Pagar y recibir el bono</span></button>
+              <p class="rg-seguro" data-rg="seguro">Pago seguro con tarjeta (Stripe). Recibirás también el justificante por email.</p>
+            </aside>
+          </form>
+        </div>
+
+        <!-- ===== Bono pagado ===== -->
+        <section id="pagado" class="rg-hecho" hidden>
+          <div id="bonoFinal"></div>
+          <div class="rg-acciones">
+            <button class="btn" type="button" id="imprimir" data-rg="imprimir">Guardar PDF / imprimir</button>
+            <a class="btn btn--line" id="compartir" target="_blank" rel="noopener" data-rg="compartir">Enviar por WhatsApp</a>
+            <button class="btn btn--line" type="button" id="copiar" data-rg="copiar">Copiar enlace del bono</button>
           </div>
+          <p class="rg-nota" data-rg="guardaEnlace">Guarda este enlace: desde él puedes volver a ver e imprimir el bono cuando quieras. Para el PDF, en la ventana de impresión elige «Guardar como PDF».</p>
+        </section>
 
-          <ul class="incluye">
-            <li data-t="inc1">Barco solo para su grupo, hasta 8 personas, con el patrón</li>
-            <li data-t="inc2">Fecha abierta: 12 meses para elegir día, según disponibilidad</li>
-            <li data-t="inc3">IVA, gasolina, amarre y seguros incluidos</li>
-          </ul>
-
-          <label class="acepto">
-            <input type="checkbox" id="acepto">
-            <span data-t="acepto">He leído y acepto las <a href="condiciones.html" target="_blank">condiciones</a> y la <a href="condiciones.html#privacidad" target="_blank">política de privacidad</a>.</span>
-          </label>
-
-          <button class="btn prim" type="submit" id="pagar"><span id="pagarTexto">Pagar y recibir el bono</span></button>
-          <p class="pago-seguro" data-t="seguro">Pago seguro con tarjeta a través de Stripe. Recibirás también el justificante por email.</p>
-        </form>
-
-        <div class="vista" aria-live="polite">
-          <div id="bonoVista"></div>
-          <p data-t="asiSeVe">Así se verá el bono. El código se genera al pagar.</p>
+        <div id="cargando" class="rg-cargando" data-rg="cargando">Cargando…</div>
+        <div id="errorBono" class="rg-hecho" hidden>
+          <div class="rg-aviso error" id="errorBonoTexto"></div>
+          <a class="btn btn--line" href="regalo.html" data-rg="volver">Volver</a>
         </div>
       </div>
     </section>
-
-    <!-- ===== Bono pagado ===== -->
-    <section id="pagado" class="hecho" hidden>
-      <div class="no-print">
-        <div class="ok" aria-hidden="true">✓</div>
-        <h2 class="titulo-listo" data-t="listoTitulo">Tu bono está listo</h2>
-        <p class="nota" data-t="listoTexto">Guárdalo en PDF o mándaselo directamente. Para reservar, quien lo recibe escribe por WhatsApp con el código y elige el día con el patrón.</p>
-      </div>
-      <div id="bonoFinal" style="margin-top: 22px"></div>
-      <div class="acciones">
-        <button class="btn prim" type="button" id="imprimir" data-t="imprimir">Guardar PDF / imprimir</button>
-        <a class="btn sec" id="compartir" target="_blank" rel="noopener" data-t="compartir">Enviar por WhatsApp</a>
-        <button class="btn sec" type="button" id="copiar" data-t="copiar">Copiar enlace del bono</button>
-      </div>
-      <p class="nota" data-t="guardaEnlace">Guarda este enlace: desde él puedes volver a ver e imprimir el bono cuando quieras. Para el PDF, en la ventana de impresión elige «Guardar como PDF».</p>
-    </section>
-
-    <div id="cargando" class="cargando" data-t="cargando">Cargando…</div>
-    <div id="errorBono" class="hecho" hidden>
-      <div class="aviso error" id="errorBonoTexto"></div>
-      <a class="btn sec" href="regalo.html" data-t="volver">Volver</a>
-    </div>
   </main>
 
-  <footer>
-    Centuria Sea Adventure · Puerto Deportivo El Candado, Málaga ·
-    <a href="condiciones.html" data-t="condiciones">Condiciones</a> ·
-    <a href="condiciones.html#privacidad" data-t="privacidad">Privacidad</a>
+  <footer class="foot">
+    <div class="wrap foot-stern" aria-hidden="true">
+      <span class="foot-name"><svg class="wordmark" viewBox="0 0 1000 172" aria-hidden="true" focusable="false"><text x="4" y="150" textLength="984" lengthAdjust="spacingAndGlyphs">CENTURIA</text></svg></span>
+      <div class="waterline"><i></i><i></i></div>
+      <span class="foot-port">Málaga</span>
+    </div>
+    <div class="wrap foot-cols">
+      <div>
+        <strong>Centuria Sea Adventure</strong>
+        <p data-i18n="pieTexto">Salidas privadas en barco con patrón.<br>Puerto Deportivo El Candado, Málaga.</p>
+        <a data-telefono href="tel:+34687549223">+34 687 549 223</a>
+        <p class="social foot-social"><a href="mailto:info@centuriaseaadventure.com">info@centuriaseaadventure.com</a></p>
+        <div class="social-icons"><a href="https://www.instagram.com/centuria_sea_adventure/" target="_blank" rel="noopener" aria-label="Instagram" title="Instagram"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.4" cy="6.6" r="0.9" fill="currentColor" stroke="none"/></svg></a><a href="https://www.facebook.com/centuriaseaadventure" target="_blank" rel="noopener" aria-label="Facebook" title="Facebook"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M14.5 21v-7h2.6l.4-3.3h-3V8.8c0-.9.3-1.6 1.6-1.6h1.6V4.3a21 21 0 0 0-2.4-.1c-2.4 0-4 1.4-4 4.1v2.4H8.6V14h2.7v7"/></svg></a><a href="https://www.tiktok.com/@centuria.sea.adventure" target="_blank" rel="noopener" aria-label="TikTok" title="TikTok"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M14 3v11.6a3.4 3.4 0 1 1-3.4-3.4"/><path d="M14 3c.4 2.7 2.3 4.6 5 4.9"/></svg></a><a href="https://www.youtube.com/@CenturiaSeaAdventure" target="_blank" rel="noopener" aria-label="YouTube" title="YouTube"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M22 12s0-3.4-.4-5a2.8 2.8 0 0 0-2-2C17.9 4.5 12 4.5 12 4.5s-5.9 0-7.6.5a2.8 2.8 0 0 0-2 2C2 8.6 2 12 2 12s0 3.4.4 5a2.8 2.8 0 0 0 2 2c1.7.5 7.6.5 7.6.5s5.9 0 7.6-.5a2.8 2.8 0 0 0 2-2c.4-1.6.4-5 .4-5Z"/><path d="m10 9.5 5 2.5-5 2.5Z"/></svg></a><a href="mailto:info@centuriaseaadventure.com" aria-label="Email: info@centuriaseaadventure.com" title="info@centuriaseaadventure.com"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3.6 6.2 8.4 6.8 8.4-6.8"/></svg></a></div>
+      </div>
+      <ul>
+        <li><a href="index.html" data-i18n="navSalidas">Salidas</a></li>
+        <li><a href="barco.html" data-i18n="navBarco">El barco</a></li>
+        <li><a href="disponibilidad.html" data-i18n="navReservar">Reservar</a></li>
+        <li><a href="contacto.html" data-i18n="navContacto">Dónde estamos</a></li>
+        <li><a href="empresas.html" data-i18n="navEmpresas">Empresas</a></li>
+      </ul>
+      <ul data-i18n="piePlanesLista">
+        <li><strong>Planes</strong></li>
+        <li><a href="despedida-de-soltero-en-barco-malaga.html">Despedidas en barco</a></li>
+        <li><a href="cumpleanos-en-barco-malaga.html">Cumpleaños en barco</a></li>
+        <li><a href="pesca-en-barco-malaga.html">Pesca con patrón</a></li>
+        <li><a href="avistamiento-de-delfines-malaga.html">Delfines en Málaga</a></li>
+        <li><a href="puesta-de-sol-en-barco-malaga.html">Puesta de sol en barco</a></li>
+        <li><a href="eclipse-2027-en-barco-malaga.html">Eclipse 2027 desde el mar</a></li>
+      </ul>
+      <ul>
+        <li><a href="condiciones.html" data-i18n="pieCondiciones">Condiciones de reserva</a></li>
+        <li><a href="condiciones.html#privacidad" data-i18n="piePrivacidad">Privacidad</a></li>
+        <li><a href="condiciones.html#aviso-legal" data-i18n="pieAviso">Aviso legal</a></li>
+        <li>© <span data-anio></span> Centuria Sea Adventure</li>
+        <li><a href="https://www.sendaazul.es/" target="_blank" rel="noopener" data-i18n="pieSendaAzul">Parte de la Senda Azul</a></li>
+      </ul>
+    </div>
+    <div class="wrap foot-credito"><p data-i18n="pieCredito">Web diseñada y desarrollada por Jorge García de Herrera · <a href="mailto:jorgeghc05@gmail.com">jorgeghc05@gmail.com</a></p></div>
   </footer>
 
-  <script>
-  (function () {
-    'use strict';
+  <a class="wa-float" data-wa href="https://wa.me/34687549223" target="_blank" rel="noopener" aria-label="WhatsApp"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4.2 19.8 5.4 16A8.3 8.3 0 1 1 8.3 18.7Z"/><path d="M9.2 8.6c-.2 2.9 3.1 6.4 6.2 6.2l.9-1.4-1.9-.9-.9.8a4.6 4.6 0 0 1-2.8-2.8l.8-.9-.9-1.9Z"/></svg><span>WhatsApp</span></a>
 
-    // Misma regla que js/datos.js: en local, el servidor local.
-    var API = /^(localhost|127\.0\.0\.1)$/.test(location.hostname)
-      ? 'http://localhost:3000'
-      : 'https://centuria-backend-xef0.onrender.com';
-
-    // Por si el servidor está dormido (Render gratis) o no responde.
-    var SALIDAS_RESPALDO = [
-      { id: 'paseo', nombre: 'Paseo por la costa', en: 'Coastal trip', horas: 4, precio: 465 },
-      { id: 'atardecer', nombre: 'Puesta de sol', en: 'Sunset trip', horas: 3, precio: 385 },
-      { id: 'delfines', nombre: 'Avistamiento de delfines', en: 'Dolphin watching', horas: 4, precio: 465 },
-      { id: 'pesca', nombre: 'Pesca con el patrón (4 h)', en: 'Fishing with the skipper (4 h)', horas: 4, precio: 465 },
-      { id: 'pesca-6h', nombre: 'Pesca con el patrón (6 h)', en: 'Fishing with the skipper (6 h)', horas: 6, precio: 780 },
-      { id: 'celebracion', nombre: 'Celebración a bordo (4 h)', en: 'Celebration on board (4 h)', horas: 4, precio: 465 },
-      { id: 'celebracion-6h', nombre: 'Celebración a bordo (6 h)', en: 'Celebration on board (6 h)', horas: 6, precio: 780 },
-      { id: 'dia', nombre: 'Salida a Maro', en: 'Trip to Maro', horas: 6, precio: 960 }
-    ];
-
-    var T = {
-      es: {
-        navSalidas: 'Salidas', navBarco: 'El barco', navDonde: 'Dónde estamos', navRegalo: 'Regalar', navReservar: 'Reservar',
-        eyebrow: 'Bono regalo', titulo: 'Regala una salida en barco',
-        intro: 'Eliges la salida, lo pagas aquí y te llega el bono al momento, listo para imprimir o mandar por WhatsApp. Quien lo recibe elige el día cuando quiera en los próximos 12 meses.',
-        cancelado: 'Has vuelto sin pagar. No se ha cobrado nada; puedes revisar los datos y probar otra vez.',
-        queSalida: '¿Qué salida regalas?', labelPara: 'Para quién es', labelDe: 'De parte de', labelMensaje: 'Un mensaje (opcional)', labelCodigo: 'Código de descuento (opcional)', aplicar: 'Aplicar', codigoOk: 'Código aplicado: {p} % de descuento.', codigoMal: 'Ese código no es válido.', codigoRed: 'No se pudo comprobar el código. Inténtalo de nuevo.',
-        phPara: 'Ana y Luis', phDe: 'Tu nombre', phMensaje: '¡Feliz aniversario! Que lo disfrutéis.',
-        inc1: 'Barco solo para su grupo, hasta 8 personas, con el patrón', inc2: 'Fecha abierta: 12 meses para elegir día, según disponibilidad', inc3: 'IVA, gasolina, amarre y seguros incluidos',
-        acepto: 'He leído y acepto las <a href="condiciones.html" target="_blank">condiciones</a> y la <a href="condiciones.html#privacidad" target="_blank">política de privacidad</a>.',
-        pagar: 'Pagar {p} y recibir el bono', pagarSin: 'Pagar y recibir el bono', redirigiendo: 'Abriendo el pago seguro…',
-        seguro: 'Pago seguro con tarjeta a través de Stripe. Recibirás también el justificante por email.',
-        asiSeVe: 'Así se verá el bono. El código se genera al pagar.',
-        bonoEtq: 'Bono regalo · Salida privada en barco', bonoPara: 'Para', bonoDe: 'De parte de {de}',
-        bonoGrupo: 'Hasta {n} personas · {h} h · con patrón', bonoCodigo: 'Código', bonoValido: 'Válido hasta',
-        bonoComo: 'Para reservar, escribe por WhatsApp con este código y elige el día con el patrón. Salida desde el Puerto Deportivo El Candado, Málaga.',
-        sinNombre: 'Nombre', pendienteCodigo: 'CEN-····-····',
-        listoTitulo: 'Tu bono está listo', listoTexto: 'Guárdalo en PDF o mándaselo directamente. Para reservar, quien lo recibe escribe por WhatsApp con el código y elige el día con el patrón.',
-        imprimir: 'Guardar PDF / imprimir', compartir: 'Enviar por WhatsApp', copiar: 'Copiar enlace del bono', copiado: '¡Enlace copiado!',
-        guardaEnlace: 'Guarda este enlace: desde él puedes volver a ver e imprimir el bono cuando quieras. Para el PDF, en la ventana de impresión elige «Guardar como PDF».',
-        whatsapp: '🎁 Te han regalado una salida en barco: {s}. Código {c}, válido hasta el {f}. Aquí tienes el bono: {u}',
-        cargando: 'Cargando…', volver: 'Volver', condiciones: 'Condiciones', privacidad: 'Privacidad',
-        eSalida: 'Elige la salida que quieres regalar.', ePara: 'Escribe para quién es el regalo.', eDe: 'Escribe tu nombre.', eAcepto: 'Tienes que aceptar las condiciones.',
-        eRed: 'No hemos podido conectar con el servidor. Si es el primer intento del día puede tardar un poco en despertar: vuelve a probar en unos segundos.',
-        eNoActivo: 'La compra de bonos aún no está activa en el servidor. Escríbenos por WhatsApp y te lo preparamos.',
-        eBono: 'No hemos encontrado este bono. Revisa el enlace o escríbenos por WhatsApp.', ePendiente: 'El pago aún se está confirmando. Recarga la página en unos segundos.',
-        estadoCanjeado: 'Este bono ya se ha usado.', estadoCaducado: 'Este bono ha caducado.', estadoAnulado: 'Este bono se anuló y se devolvió el importe.',
-        meses: ['enero','febrero','marzo','abril','mayo','junio','julio','agosto','septiembre','octubre','noviembre','diciembre']
-      },
-      en: {
-        navSalidas: 'Trips', navBarco: 'The boat', navDonde: 'Find us', navRegalo: 'Gift', navReservar: 'Book',
-        eyebrow: 'Gift voucher', titulo: 'Give a boat trip as a gift',
-        intro: 'Choose the trip, pay here and get the voucher right away, ready to print or send on WhatsApp. They pick the day whenever they like within the next 12 months.',
-        cancelado: 'You came back without paying. Nothing was charged; check the details and try again.',
-        queSalida: 'Which trip are you giving?', labelPara: 'Who is it for', labelDe: 'From', labelMensaje: 'A message (optional)', labelCodigo: 'Discount code (optional)', aplicar: 'Apply', codigoOk: 'Code applied: {p}% off.', codigoMal: 'That code is not valid.', codigoRed: 'The code could not be checked. Please try again.',
-        phPara: 'Anna and Luke', phDe: 'Your name', phMensaje: 'Happy anniversary! Enjoy it.',
-        inc1: 'The boat just for their group, up to 8 people, with the skipper', inc2: 'Open date: 12 months to choose a day, subject to availability', inc3: 'VAT, fuel, mooring and insurance included',
-        acepto: 'I have read and accept the <a href="condiciones.html" target="_blank">terms</a> and the <a href="condiciones.html#privacidad" target="_blank">privacy policy</a>.',
-        pagar: 'Pay {p} and get the voucher', pagarSin: 'Pay and get the voucher', redirigiendo: 'Opening secure payment…',
-        seguro: 'Secure card payment through Stripe. You will also get the receipt by email.',
-        asiSeVe: 'This is how the voucher will look. The code is created when you pay.',
-        bonoEtq: 'Gift voucher · Private boat trip', bonoPara: 'For', bonoDe: 'From {de}',
-        bonoGrupo: 'Up to {n} people · {h} h · with skipper', bonoCodigo: 'Code', bonoValido: 'Valid until',
-        bonoComo: 'To book, send us this code on WhatsApp and choose the day with the skipper. Departure from Puerto Deportivo El Candado, Málaga.',
-        sinNombre: 'Name', pendienteCodigo: 'CEN-····-····',
-        listoTitulo: 'Your voucher is ready', listoTexto: 'Save it as a PDF or send it straight away. To book, they message us on WhatsApp with the code and choose the day with the skipper.',
-        imprimir: 'Save PDF / print', compartir: 'Send on WhatsApp', copiar: 'Copy voucher link', copiado: 'Link copied!',
-        guardaEnlace: 'Keep this link: you can come back to view and print the voucher any time. For a PDF, choose "Save as PDF" in the print window.',
-        whatsapp: '🎁 You have been given a boat trip: {s}. Code {c}, valid until {f}. Here is the voucher: {u}',
-        cargando: 'Loading…', volver: 'Back', condiciones: 'Terms', privacidad: 'Privacy',
-        eSalida: 'Choose the trip you want to give.', ePara: 'Write who the gift is for.', eDe: 'Write your name.', eAcepto: 'You need to accept the terms.',
-        eRed: 'We could not reach the server. If it is the first try of the day it can take a moment to wake up: try again in a few seconds.',
-        eNoActivo: 'Voucher sales are not active on the server yet. Message us on WhatsApp and we will prepare it for you.',
-        eBono: 'We could not find this voucher. Check the link or message us on WhatsApp.', ePendiente: 'The payment is still being confirmed. Reload the page in a few seconds.',
-        estadoCanjeado: 'This voucher has already been used.', estadoCaducado: 'This voucher has expired.', estadoAnulado: 'This voucher was cancelled and refunded.',
-        meses: ['January','February','March','April','May','June','July','August','September','October','November','December']
-      }
-    };
-
-    var $ = function (id) { return document.getElementById(id); };
-    var leer = function (k) { try { return localStorage.getItem(k); } catch (e) { return null; } };
-    var guardar = function (k, v) { try { localStorage.setItem(k, v); } catch (e) {} };
-    var params = new URLSearchParams(location.search);
-    var idioma = params.get('lang') === 'en' || (!params.get('lang') && (leer('idioma') || '') === 'en') ? 'en' : 'es';
-    var salidas = SALIDAS_RESPALDO.slice();
-    var maxPersonas = 8;
-    var bonoPagado = null;
-    var descuento = { codigo: '', pct: 0 };
-
-    function t(k, vars) {
-      var s = T[idioma][k] || T.es[k] || k;
-      if (vars) Object.keys(vars).forEach(function (v) { s = s.split('{' + v + '}').join(vars[v]); });
-      return s;
-    }
-    function esc(s) {
-      return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; });
-    }
-    function euros(n) { return n.toLocaleString(idioma === 'en' ? 'en-GB' : 'es-ES') + ' €'; }
-    function fechaLarga(iso) {
-      if (!iso) return '';
-      var p = iso.split('-').map(Number);
-      return idioma === 'en' ? p[2] + ' ' + t('meses')[p[1] - 1] + ' ' + p[0] : p[2] + ' de ' + t('meses')[p[1] - 1] + ' de ' + p[0];
-    }
-    function caducaEstimada() {
-      var d = new Date(); d.setMonth(d.getMonth() + 12);
-      return d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0');
-    }
-    function salidaElegida() {
-      var r = document.querySelector('input[name=salida]:checked');
-      return r ? salidas.find(function (s) { return s.id === r.value; }) : null;
-    }
-
-    function aplicarIdioma() {
-      document.documentElement.lang = idioma;
-      document.querySelectorAll('[data-t]').forEach(function (el) { el.innerHTML = t(el.getAttribute('data-t')); });
-      document.querySelectorAll('[data-ph]').forEach(function (el) { el.placeholder = t(el.getAttribute('data-ph')); });
-      document.querySelectorAll('[data-idioma]').forEach(function (b) { b.setAttribute('aria-pressed', String(b.dataset.idioma === idioma)); });
-      if (bonoPagado) pintarPagado(bonoPagado);
-      else { pintarSalidas(); actualizar(); }
-    }
-
-    function pintarSalidas() {
-      var elegida = (salidaElegida() || {}).id || params.get('servicio') || 'atardecer';
-      $('salidas').innerHTML = salidas.map(function (s) {
-        return '<label class="salida"><input type="radio" name="salida" value="' + esc(s.id) + '"' + (s.id === elegida ? ' checked' : '') + '>' +
-          '<span class="nom">' + esc(idioma === 'en' ? s.en : s.nombre) + '<small>' + s.horas + ' h</small></span>' +
-          '<span class="pre">' + euros(s.precio) + '</span></label>';
-      }).join('');
-    }
-
-    function htmlBono(d) {
-      var nombre = idioma === 'en' ? d.salidaEn : d.salida;
-      return '<article class="bono">' +
-        '<div class="foto"><img src="imagenes/logo-centuria.png" alt=""><div class="nom">CENTURIA<small>SEA ADVENTURE · MÁLAGA</small></div></div>' +
-        '<div class="datos">' +
-          '<span class="etq">' + esc(t('bonoEtq')) + '</span>' +
-          '<p class="para">' + esc(t('bonoPara')) + ' ' + esc(d.para || t('sinNombre')) + '</p>' +
-          '<div class="que">' + esc(nombre || '') + '<small>' + esc(t('bonoGrupo', { n: maxPersonas, h: d.horas || '–' })) + '</small></div>' +
-          (d.mensaje ? '<p class="msj">“' + esc(d.mensaje) + '”</p>' : '') +
-          (d.de ? '<p class="de">' + esc(t('bonoDe', { de: d.de })) + '</p>' : '') +
-          '<div class="pie"><div class="codigo"><span>' + esc(t('bonoCodigo')) + '</span><strong>' + esc(d.codigo || t('pendienteCodigo')) + '</strong></div>' +
-          '<div style="text-align:right"><span>' + esc(t('bonoValido')) + '</span><strong>' + esc(fechaLarga(d.caduca)) + '</strong></div></div>' +
-          '<p class="como">' + esc(t('bonoComo')) + '</p>' +
-        '</div></article>';
-    }
-
-    function actualizar() {
-      var s = salidaElegida();
-      $('bonoVista').innerHTML = htmlBono({
-        salida: s && s.nombre, salidaEn: s && s.en, horas: s && s.horas,
-        para: $('para').value.trim(), de: $('de').value.trim(), mensaje: $('mensaje').value.trim(), caduca: caducaEstimada()
-      });
-      $('cuenta').textContent = $('mensaje').value.length;
-      $('pagarTexto').textContent = s ? t('pagar', { p: euros(precioFinal(s)) }) : t('pagarSin');
-    }
-
-    function precioFinal(s) { return Math.max(1, Math.round(s.precio * (100 - Math.min(descuento.pct, 100)) / 100)); }
-
-    function aplicarCodigo() {
-      var c = $('codigo').value.trim().toUpperCase();
-      descuento = { codigo: '', pct: 0 };
-      $('codigoMsg').textContent = '';
-      if (!c) { actualizar(); return; }
-      fetchJSON(API + '/api/validar-codigo', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ codigo: c }) }).then(function (j) {
-        if (j.valido) { descuento = { codigo: c, pct: j.descuento }; $('codigoMsg').textContent = t('codigoOk', { p: j.descuento }); }
-        else $('codigoMsg').textContent = t('codigoMal');
-        actualizar();
-      }).catch(function () { $('codigoMsg').textContent = t('codigoRed'); });
-    }
-
-    function mostrarError(msg) {
-      $('error').textContent = msg;
-      $('error').hidden = !msg;
-      if (msg) $('error').scrollIntoView({ behavior: 'smooth', block: 'center' });
-    }
-
-    function fetchJSON(url, opciones, intentos) {
-      intentos = intentos || 1;
-      return fetch(url, opciones).then(function (r) {
-        return r.json().catch(function () { return {}; }).then(function (j) { j._status = r.status; return j; });
-      }).catch(function (e) {
-        if (intentos > 1) return new Promise(function (ok) { setTimeout(ok, 3000); }).then(function () { return fetchJSON(url, opciones, intentos - 1); });
-        throw e;
-      });
-    }
-
-    function enviar(ev) {
-      ev.preventDefault();
-      mostrarError('');
-      var s = salidaElegida();
-      var para = $('para').value.trim(), de = $('de').value.trim();
-      if (!s) return mostrarError(t('eSalida'));
-      if (!para) { $('para').focus(); return mostrarError(t('ePara')); }
-      if (!de) { $('de').focus(); return mostrarError(t('eDe')); }
-      if (!$('acepto').checked) return mostrarError(t('eAcepto'));
-      var boton = $('pagar');
-      boton.disabled = true;
-      $('pagarTexto').textContent = t('redirigiendo');
-      fetchJSON(API + '/api/bono/checkout', {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ servicio: s.id, para: para, de: de, mensaje: $('mensaje').value.trim(), codigoDescuento: descuento.codigo || undefined, idioma: idioma, aceptaCondiciones: true })
-      }, 3).then(function (j) {
-        if (j.url) { location.href = j.url; return; }
-        throw new Error(j.error || (j._status === 404 ? t('eNoActivo') : t('eRed')));
-      }).catch(function (e) {
-        boton.disabled = false;
-        actualizar();
-        mostrarError(e && e.message && e.message !== 'Failed to fetch' ? e.message : t('eRed'));
-      });
-    }
-
-    function pintarPagado(d) {
-      $('bonoFinal').innerHTML = htmlBono(d);
-      var nombre = idioma === 'en' ? d.salidaEn : d.salida;
-      var texto = t('whatsapp', { s: nombre, c: d.codigo, f: fechaLarga(d.caduca), u: location.href });
-      $('compartir').href = 'https://wa.me/?text=' + encodeURIComponent(texto);
-      var aviso = { canjeado: 'estadoCanjeado', caducado: 'estadoCaducado', anulado: 'estadoAnulado' }[d.estado];
-      var existente = document.querySelector('#pagado .aviso');
-      if (existente) existente.remove();
-      if (aviso) $('bonoFinal').insertAdjacentHTML('beforebegin', '<div class="aviso info no-print">' + esc(t(aviso)) + '</div>');
-      document.title = (idioma === 'en' ? 'Gift voucher ' : 'Bono regalo ') + d.codigo + ' · Centuria';
-    }
-
-    function cargarBono(sesion, intentos) {
-      fetchJSON(API + '/api/bono?sesion=' + encodeURIComponent(sesion), {}, 3).then(function (j) {
-        if (j._status === 402 && intentos > 0) return setTimeout(function () { cargarBono(sesion, intentos - 1); }, 2500);
-        $('cargando').hidden = true;
-        if (j._status !== 200) {
-          $('errorBonoTexto').textContent = j._status === 402 ? t('ePendiente') : j._status === 404 || j._status === 400 ? t('eBono') : (j.error || t('eRed'));
-          $('errorBono').hidden = false;
-          return;
-        }
-        bonoPagado = j;
-        maxPersonas = j.maxPersonas || maxPersonas;
-        if (!params.get('lang') && !leer('idioma')) { idioma = j.idioma; aplicarIdioma(); }
-        pintarPagado(j);
-        $('pagado').hidden = false;
-      }).catch(function () {
-        $('cargando').hidden = true;
-        $('errorBonoTexto').textContent = t('eRed');
-        $('errorBono').hidden = false;
-      });
-    }
-
-    document.querySelectorAll('[data-idioma]').forEach(function (b) {
-      b.addEventListener('click', function () { idioma = b.dataset.idioma; guardar('idioma', idioma); aplicarIdioma(); });
-    });
-    $('imprimir').addEventListener('click', function () { window.print(); });
-    $('copiar').addEventListener('click', function () {
-      var hecho = function () { $('copiar').textContent = t('copiado'); setTimeout(function () { $('copiar').textContent = t('copiar'); }, 2000); };
-      if (navigator.clipboard) navigator.clipboard.writeText(location.href).then(hecho, function () { prompt('', location.href); });
-      else prompt('', location.href);
-    });
-
-    var sesion = params.get('sesion');
-    if (sesion) {
-      aplicarIdioma();
-      cargarBono(sesion, 4);
-    } else {
-      $('form').addEventListener('submit', enviar);
-      $('aplicarCodigo').addEventListener('click', aplicarCodigo);
-      $('codigo').addEventListener('keydown', function (e) { if (e.key === 'Enter') { e.preventDefault(); aplicarCodigo(); } });
-      $('codigo').addEventListener('input', function () { if (descuento.codigo && $('codigo').value.trim().toUpperCase() !== descuento.codigo) { descuento = { codigo: '', pct: 0 }; $('codigoMsg').textContent = ''; } });
-      $('form').addEventListener('input', actualizar);
-      $('form').addEventListener('change', actualizar);
-      if (params.get('cancelado')) $('avisoCancelado').hidden = false;
-      aplicarIdioma();
-      $('cargando').hidden = true;
-      $('comprar').hidden = false;
-      // Precios del servidor (y lo despierta antes de pagar).
-      fetchJSON(API + '/api/bono/salidas').then(function (j) {
-        if (j && Array.isArray(j.salidas) && j.salidas.length) { salidas = j.salidas; pintarSalidas(); actualizar(); }
-      }).catch(function () {});
-    }
-  })();
-  </script>
+  <script defer src="js/datos.js?v=2612221156"></script>
+  <script defer src="js/en.js?v=2612221217"></script>
+  <script defer src="js/app.js?v=2612221211"></script>
+  <script defer src="js/regalo.js?v=2612221217"></script>
 </body>
 </html>
