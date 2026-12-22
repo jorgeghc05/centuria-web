@@ -208,6 +208,15 @@
             <div class="ayuda"><span id="cuenta">0</span>/200</div>
           </div>
 
+          <div class="campo">
+            <label class="tit" for="codigo" data-t="labelCodigo">Código de descuento (opcional)</label>
+            <div style="display:flex;gap:8px">
+              <input type="text" id="codigo" maxlength="40" autocomplete="off" style="flex:1">
+              <button type="button" class="btn sec" id="aplicarCodigo" data-t="aplicar">Aplicar</button>
+            </div>
+            <div class="ayuda" id="codigoMsg" aria-live="polite"></div>
+          </div>
+
           <ul class="incluye">
             <li data-t="inc1">Barco solo para su grupo, hasta 8 personas, con el patrón</li>
             <li data-t="inc2">Fecha abierta: 12 meses para elegir día, según disponibilidad</li>
@@ -274,9 +283,9 @@
       { id: 'atardecer', nombre: 'Puesta de sol', en: 'Sunset trip', horas: 3, precio: 385 },
       { id: 'delfines', nombre: 'Avistamiento de delfines', en: 'Dolphin watching', horas: 4, precio: 465 },
       { id: 'pesca', nombre: 'Pesca con el patrón (4 h)', en: 'Fishing with the skipper (4 h)', horas: 4, precio: 465 },
-      { id: 'pesca-6h', nombre: 'Pesca con el patrón (6 h)', en: 'Fishing with the skipper (6 h)', horas: 6, precio: 660 },
+      { id: 'pesca-6h', nombre: 'Pesca con el patrón (6 h)', en: 'Fishing with the skipper (6 h)', horas: 6, precio: 780 },
       { id: 'celebracion', nombre: 'Celebración a bordo (4 h)', en: 'Celebration on board (4 h)', horas: 4, precio: 465 },
-      { id: 'celebracion-6h', nombre: 'Celebración a bordo (6 h)', en: 'Celebration on board (6 h)', horas: 6, precio: 660 },
+      { id: 'celebracion-6h', nombre: 'Celebración a bordo (6 h)', en: 'Celebration on board (6 h)', horas: 6, precio: 780 },
       { id: 'dia', nombre: 'Salida a Maro', en: 'Trip to Maro', horas: 6, precio: 960 }
     ];
 
@@ -286,7 +295,7 @@
         eyebrow: 'Bono regalo', titulo: 'Regala una salida en barco',
         intro: 'Eliges la salida, lo pagas aquí y te llega el bono al momento, listo para imprimir o mandar por WhatsApp. Quien lo recibe elige el día cuando quiera en los próximos 12 meses.',
         cancelado: 'Has vuelto sin pagar. No se ha cobrado nada; puedes revisar los datos y probar otra vez.',
-        queSalida: '¿Qué salida regalas?', labelPara: 'Para quién es', labelDe: 'De parte de', labelMensaje: 'Un mensaje (opcional)',
+        queSalida: '¿Qué salida regalas?', labelPara: 'Para quién es', labelDe: 'De parte de', labelMensaje: 'Un mensaje (opcional)', labelCodigo: 'Código de descuento (opcional)', aplicar: 'Aplicar', codigoOk: 'Código aplicado: {p} % de descuento.', codigoMal: 'Ese código no es válido.', codigoRed: 'No se pudo comprobar el código. Inténtalo de nuevo.',
         phPara: 'Ana y Luis', phDe: 'Tu nombre', phMensaje: '¡Feliz aniversario! Que lo disfrutéis.',
         inc1: 'Barco solo para su grupo, hasta 8 personas, con el patrón', inc2: 'Fecha abierta: 12 meses para elegir día, según disponibilidad', inc3: 'IVA, gasolina, amarre y seguros incluidos',
         acepto: 'He leído y acepto las <a href="condiciones.html" target="_blank">condiciones</a> y la <a href="condiciones.html#privacidad" target="_blank">política de privacidad</a>.',
@@ -314,7 +323,7 @@
         eyebrow: 'Gift voucher', titulo: 'Give a boat trip as a gift',
         intro: 'Choose the trip, pay here and get the voucher right away, ready to print or send on WhatsApp. They pick the day whenever they like within the next 12 months.',
         cancelado: 'You came back without paying. Nothing was charged; check the details and try again.',
-        queSalida: 'Which trip are you giving?', labelPara: 'Who is it for', labelDe: 'From', labelMensaje: 'A message (optional)',
+        queSalida: 'Which trip are you giving?', labelPara: 'Who is it for', labelDe: 'From', labelMensaje: 'A message (optional)', labelCodigo: 'Discount code (optional)', aplicar: 'Apply', codigoOk: 'Code applied: {p}% off.', codigoMal: 'That code is not valid.', codigoRed: 'The code could not be checked. Please try again.',
         phPara: 'Anna and Luke', phDe: 'Your name', phMensaje: 'Happy anniversary! Enjoy it.',
         inc1: 'The boat just for their group, up to 8 people, with the skipper', inc2: 'Open date: 12 months to choose a day, subject to availability', inc3: 'VAT, fuel, mooring and insurance included',
         acepto: 'I have read and accept the <a href="condiciones.html" target="_blank">terms</a> and the <a href="condiciones.html#privacidad" target="_blank">privacy policy</a>.',
@@ -347,6 +356,7 @@
     var salidas = SALIDAS_RESPALDO.slice();
     var maxPersonas = 8;
     var bonoPagado = null;
+    var descuento = { codigo: '', pct: 0 };
 
     function t(k, vars) {
       var s = T[idioma][k] || T.es[k] || k;
@@ -412,7 +422,21 @@
         para: $('para').value.trim(), de: $('de').value.trim(), mensaje: $('mensaje').value.trim(), caduca: caducaEstimada()
       });
       $('cuenta').textContent = $('mensaje').value.length;
-      $('pagarTexto').textContent = s ? t('pagar', { p: euros(s.precio) }) : t('pagarSin');
+      $('pagarTexto').textContent = s ? t('pagar', { p: euros(precioFinal(s)) }) : t('pagarSin');
+    }
+
+    function precioFinal(s) { return Math.max(1, Math.round(s.precio * (100 - Math.min(descuento.pct, 100)) / 100)); }
+
+    function aplicarCodigo() {
+      var c = $('codigo').value.trim().toUpperCase();
+      descuento = { codigo: '', pct: 0 };
+      $('codigoMsg').textContent = '';
+      if (!c) { actualizar(); return; }
+      fetchJSON(API + '/api/validar-codigo', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ codigo: c }) }).then(function (j) {
+        if (j.valido) { descuento = { codigo: c, pct: j.descuento }; $('codigoMsg').textContent = t('codigoOk', { p: j.descuento }); }
+        else $('codigoMsg').textContent = t('codigoMal');
+        actualizar();
+      }).catch(function () { $('codigoMsg').textContent = t('codigoRed'); });
     }
 
     function mostrarError(msg) {
@@ -446,7 +470,7 @@
       fetchJSON(API + '/api/bono/checkout', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ servicio: s.id, para: para, de: de, mensaje: $('mensaje').value.trim(), idioma: idioma, aceptaCondiciones: true })
+        body: JSON.stringify({ servicio: s.id, para: para, de: de, mensaje: $('mensaje').value.trim(), codigoDescuento: descuento.codigo || undefined, idioma: idioma, aceptaCondiciones: true })
       }, 3).then(function (j) {
         if (j.url) { location.href = j.url; return; }
         throw new Error(j.error || (j._status === 404 ? t('eNoActivo') : t('eRed')));
@@ -506,6 +530,9 @@
       cargarBono(sesion, 4);
     } else {
       $('form').addEventListener('submit', enviar);
+      $('aplicarCodigo').addEventListener('click', aplicarCodigo);
+      $('codigo').addEventListener('keydown', function (e) { if (e.key === 'Enter') { e.preventDefault(); aplicarCodigo(); } });
+      $('codigo').addEventListener('input', function () { if (descuento.codigo && $('codigo').value.trim().toUpperCase() !== descuento.codigo) { descuento = { codigo: '', pct: 0 }; $('codigoMsg').textContent = ''; } });
       $('form').addEventListener('input', actualizar);
       $('form').addEventListener('change', actualizar);
       if (params.get('cancelado')) $('avisoCancelado').hidden = false;

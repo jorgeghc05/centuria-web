@@ -556,8 +556,8 @@ html[lang='en'] .trip-price::after { content: 'per trip'; }
   overscroll-behavior-x: contain;
 }
 .carrusel-pista::-webkit-scrollbar { display: none; }
-.plan-colab { margin-top: 10px; opacity: .7; }
-.plan-colab a { text-decoration: underline; text-underline-offset: 2px; }
+.plan-ficha .plan-colab { margin-top: 14px; padding-top: 12px; border-top: 1px solid rgba(255, 255, 255, 0.14); }
+.plan-ficha .plan-colab a { color: var(--white); text-decoration: underline; text-underline-offset: 2px; }
 .carrusel-pista img.entera { object-fit: contain; background: #0a2036; }
 .carrusel-pista:focus-visible { outline: 2px solid var(--accent); outline-offset: -2px; }
 .carrusel-pista img, .carrusel-pista video { flex: 0 0 100%; width: 100%; height: 100%; object-fit: cover; scroll-snap-align: start; user-select: none; background: #000; }
@@ -665,6 +665,8 @@ html.sin-scroll { overflow: hidden; }
   box-shadow: inset 0 0 0 1px var(--border-2);
 }
 .ficha-plan li:not(:last-child)::after { content: ''; position: absolute; left: 11.5px; top: 28px; bottom: 4px; width: 1px; background: var(--border-2); }
+.ficha-texto .ficha-colab { margin-top: 28px; padding-top: 16px; border-top: 1px solid var(--border); font-size: 0.85rem; color: var(--text-3); }
+.ficha-colab a { color: inherit; text-decoration: underline; text-underline-offset: 2px; }
 .ficha-listas { display: grid; grid-template-columns: 1fr 1fr; gap: 0 28px; }
 .ficha-listas .ticks { columns: 1; }
 .ficha-pie {
