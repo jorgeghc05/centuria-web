@@ -165,7 +165,7 @@ const EN = {
   exitoTitulo: 'Deposit paid, trip booked',
   exitoLead: 'Stripe will email you the receipt. The slot is already in the skipper’s calendar.',
   exitoSiguiente: 'What happens now',
-  exitoLista: '<li>The skipper messages you on WhatsApp to confirm details and the boarding point.</li><li>The day before he checks the forecast. If the sea is not fit to go out, he offers another date or refunds the deposit.</li><li>You pay the rest in cash on board on the day.</li>',
+  exitoLista: '<li>The skipper messages you on WhatsApp to confirm details and the boarding point.</li><li>The day before your trip, the skipper checks the weather and sea forecast. If it is not safe to go out, he offers you another date or refunds your deposit.</li><li>You pay the rest in cash on board on the day.</li>',
   cartaEyebrow: 'Cruising area',
   cartaTexto: 'From the bay of Málaga to the cliffs of Maro. Pick an area to see the route, the distance from El Candado and the trips that go there.',
   // Portada (versión formal)
@@ -260,7 +260,6 @@ const EN = {
   eq1l: '<li>Bimini top for shade</li><li>Teak deck and bow sunbed</li><li>Swim platform with shower</li><li>Sound system with outdoor speakers</li><li>Cool box with ice</li><li>Full bathroom on board</li>',
   eq2t: 'Navigation and safety',
   eq2l: '<li>GPS and chart plotter</li><li>VHF radio</li><li>Depth sounder</li><li>Approved life jackets</li><li>Fully licensed and insured</li>',
-  colabTexto: 'We work with <a href="https://ecodive.es/" target="_blank" rel="noopener">Eco&amp;Dive</a>, a sustainable diving school in Málaga.',
   eq3t: 'For fishing',
   eq3l: '<li>Fish finder</li><li>Live bait well</li><li>Rod holders</li>',
   permTitulo: 'Allowed on board',

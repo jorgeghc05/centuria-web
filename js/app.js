@@ -48,6 +48,7 @@ const UI = {
     incluye: 'Incluido',
     llevar: 'Qué traer',
     porPersonaCorto: 'por persona',
+    colab: 'Colaboramos con <a href="https://ecodive.es/" target="_blank" rel="noopener">Eco&amp;Dive</a>, escuela de buceo sostenible.',
     notaPrecio: 'IVA y gasolina incluidos. Al reservar pagas una señal de 50 € por reserva; el resto, en efectivo el día de la salida.',
     notaPrecioEvento: 'IVA y gasolina incluidos. Al reservar pagas una señal de 20 € por persona; el resto, en efectivo el día de la salida.',
     notaProvisional: 'La fecha la fija la organización. Si cambia, te ofrecemos la nueva o te devolvemos la señal.',
@@ -88,6 +89,7 @@ const UI = {
     incluye: 'Included',
     llevar: 'What to bring',
     porPersonaCorto: 'per person',
+    colab: 'We work with <a href="https://ecodive.es/" target="_blank" rel="noopener">Eco&amp;Dive</a>, a sustainable diving school.',
     notaPrecio: 'VAT and fuel included. To book you pay a €50 deposit per booking; the rest in cash on the day.',
     notaPrecioEvento: 'VAT and fuel included. To book you pay a €20 per person deposit; the rest in cash on the day.',
     notaProvisional: 'The organisers set the date. If it changes, we offer you the new one or refund the deposit.',
@@ -493,6 +495,7 @@ const Ficha = {
           ${t.mas ? `<p>${escapar(t.mas)}</p>` : ''}
           ${t.plan ? `<h3>${Idioma.t('plan')}</h3><ol class="ficha-plan">${t.plan.map(p => `<li>${escapar(p)}</li>`).join('')}</ol>` : ''}
           ${this.htmlComun(s)}
+          <p class="ficha-colab">${Idioma.t('colab')}</p>
         </div>`,
       pie: `<div class="ficha-precios">${precios}</div><p class="small">${Idioma.t('notaPrecio')}</p>`
     };

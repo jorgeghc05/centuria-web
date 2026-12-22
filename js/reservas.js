@@ -46,11 +46,12 @@ const TX = {
     gratis: 'gratis',
     sinFecha: 'Toca un día del calendario.',
     fechaElegida: f => `Día elegido: ${f}`,
-    marNota: 'Es una previsión: la víspera decide el patrón. Si el mar no deja salir, se cambia la fecha o se devuelve la señal.',
+    marNota: 'Es solo una previsión: el día antes de la salida, el patrón consulta el parte y decide si se puede salir. Si no, se cambia la fecha o se devuelve la señal.',
     sinTurnos: 'Ese día no hay hueco para esta salida.',
     elegirFranja: 'Elige franja',
     elegirHora: 'Elige la hora de salida',
-    horaContacto: 'Si la hora que buscas no aparece, <a href="https://wa.me/34687549223" target="_blank" rel="noopener">escribe al patrón</a>.',
+    horaContacto: 'Si la hora de inicio que buscas no figura entre las opciones, <a href="https://wa.me/34687549223" target="_blank" rel="noopener">contacta con el patrón</a>.',
+    horaSinDia: 'Elige primero el día en el calendario y aquí aparecerán las horas de salida.',
     horaFija: 'Horario',
     salida: 'Salida',
     vuelta: 'Vuelta',
@@ -117,11 +118,12 @@ const TX = {
     gratis: 'free',
     sinFecha: 'Tap a day on the calendar.',
     fechaElegida: f => `Chosen day: ${f}`,
-    marNota: 'This is a forecast: the skipper decides the evening before. If the sea rules the trip out, you change the date or get the deposit back.',
+    marNota: 'This is only a forecast: the day before your trip, the skipper checks the weather report and decides whether it is safe to go out. If not, you change the date or get the deposit back.',
     sinTurnos: 'No room that day for this trip.',
     elegirFranja: 'Pick a time slot',
     elegirHora: 'Pick your start time',
-    horaContacto: 'If the time you want is not listed, <a href="https://wa.me/34687549223" target="_blank" rel="noopener">message the skipper</a>.',
+    horaContacto: 'If the start time you are looking for is not among the options, please <a href="https://wa.me/34687549223" target="_blank" rel="noopener">contact the skipper</a>.',
+    horaSinDia: 'First choose a day in the calendar and the start times will appear here.',
     horaFija: 'Time',
     salida: 'Departure',
     vuelta: 'Back',
@@ -269,6 +271,8 @@ const Reservas = {
     };
     const elegido = padreDe(actual);
 
+    const srvActual = SALIDAS.find(x => x.id === actual);
+    const modoHoraLibre = Boolean(srvActual && srvActual.modo === 'inicio');
     let duracion = '';
     if (elegido) {
       const vs = variantes(elegido);
@@ -289,7 +293,7 @@ const Reservas = {
         <span class="pk-foto">${img ? `<img src="${img}" alt="" loading="lazy" width="64" height="64">` : ''}</span>
         <span class="pk-texto"><strong>${escapar(p[l].nombre)}</strong><small>${horas} h${precio ? ` · ${precio}` : ''}</small></span>
         <span class="pk-marca" aria-hidden="true"></span>
-      </button>${marcada ? duracion : ''}`;
+      </button>${marcada ? duracion + (modoHoraLibre ? '<div id="turnos-hueco"></div>' : '') : ''}`;
     }).join('');
 
     const eventos = EVENTOS.filter(e => e.fecha >= hoy).map(e => {
@@ -307,6 +311,11 @@ const Reservas = {
 
     const otro = (id, txt) => `<button type="button" class="pk-pill pk-pill--otro${actual === id ? ' is-on' : ''}" role="radio" aria-checked="${actual === id}" data-id="${id}">${escapar(txt)}</button>`;
 
+    // La barra de horas (#turnos) se mueve junto a la duración en las salidas de hora libre: antes de repintar se devuelve a su sitio.
+    const turnos = $('#turnos');
+    const ref = $('#nota-evento');
+    if (turnos && ref && turnos.parentNode !== ref.parentNode) ref.before(turnos);
+
     caja.innerHTML = `
       <div class="pk-grupo" role="radiogroup" aria-label="${this.tx('grupoSalidas')}">
         <p class="pk-titulo">${this.tx('grupoSalidas')}</p>
@@ -314,6 +323,9 @@ const Reservas = {
       </div>
       ${eventos ? `<details class="pk-grupo pk-det"${abierto ? ' open' : ''}><summary class="pk-titulo">${this.tx('grupoEventos')}</summary><div class="pk-eventos" role="radiogroup" aria-label="${this.tx('grupoEventos')}">${eventos}</div></details>` : ''}
       <div class="pk-grupo" role="radiogroup" aria-label="${this.tx('grupoOtros')}"><p class="pk-titulo">${this.tx('grupoOtros')}</p><div class="pk-otros">${otro('regalo', this.tx('regalo'))}${otro('personalizado', this.tx('personalizado'))}</div></div>`;
+    // Si la salida es de hora libre, la barra de horas va justo debajo de la duración.
+    const hueco = $('#turnos-hueco');
+    if (hueco && $('#turnos')) hueco.appendChild($('#turnos'));
   },
 
   // -------------------------------------------------------------------------
@@ -541,7 +553,8 @@ const Reservas = {
     if (!this.eleccion && libres.length === 1 && srv.tipo !== 'personalizado') this.eleccion = libres[0].valor;
 
     if (!this.fecha || srv.tipo === 'regalo') {
-      caja.innerHTML = '';
+      caja.innerHTML = srv.tipo !== 'regalo' && srv.tipo !== 'evento' && srv.datos && srv.datos.modo === 'inicio'
+        ? `<p class="small">${this.tx('horaSinDia')}</p>` : '';
       caja.className = 'horarios';
       return;
     }
