@@ -83,7 +83,7 @@ const SALIDAS = [
     precio: 275,
     // Solo estas horas de salida: así encajan con los turnos de 2 h sin romper otras salidas.
     horasInicio: ['10:00', '12:00', '16:00', '18:00'],
-    fotos: ['imagenes/centuria_atraque1.jpg', 'imagenes/clientes_flotadores.jpg'],
+    fotos: ['imagenes/centuria_proa_nueva.jpg', 'imagenes/clientes_flotadores.jpg'],
     horas: 2,
     modo: 'inicio',
     es: { nombre: 'Paseo por la costa', duracion: '2 horas', texto: 'Salida corta por la bahía con parada para un baño. Sujeta a confirmación del patrón según disponibilidad.' },
