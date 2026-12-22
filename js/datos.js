@@ -129,10 +129,11 @@ const SALIDAS = [
     // Variante larga de la celebración. Se muestra en la misma fila que la de 4 horas.
     id: 'celebracion-6h',
     grupo: 'celebracion',
-    precio: 660,
+    precio: 780,
     fotos: ['imagenes/clientes_fiesta_flotadores.jpg', 'imagenes/clientes_grupo_amigos.jpg', 'imagenes/cascada_maro_dron.jpg'],
     horas: 6,
     modo: 'inicio',
+    ultimaSalida: '15:00',
     es: {
       nombre: 'Celebración a bordo',
       duracion: '6 horas',
@@ -265,11 +266,12 @@ const SALIDAS = [
     // Jornada larga de pesca. Se muestra en la misma fila que la de 4 horas. Se puede salir antes (8:30).
     id: 'pesca-6h',
     grupo: 'pesca',
-    precio: 660,
+    precio: 780,
     fotos: ['imagenes/pesca_grupo_popa.jpg', 'imagenes/pesca_cana_mar.jpg', 'imagenes/pesca_captura_dia.jpg'],
     horas: 6,
     modo: 'inicio',
     primeraSalida: '08:30',
+    ultimaSalida: '15:00',
     es: {
       nombre: 'Pesca con el patrón',
       duracion: '6 horas',

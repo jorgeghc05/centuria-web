@@ -291,7 +291,7 @@ const Horario = {
    */
   ultimaSalidaMin(s) {
     const porVuelta = this.aMin(JORNADA.ultimaVuelta) - s.horas * 60;
-    return s.ultimaSalida ? Math.min(porVuelta, this.aMin(s.ultimaSalida)) : porVuelta;
+    return s.ultimaSalida ? this.aMin(s.ultimaSalida) : porVuelta;
   },
 
   /**

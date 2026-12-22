@@ -37,7 +37,7 @@ const TX = {
     pkDesde: 'desde',
     pkDuracion: 'Duración',
     pkSalida: 'Elige tu salida',
-    regalo: 'Bono regalo (se paga aquí, 6 meses)',
+    regalo: 'Bono regalo (se paga aquí, 12 meses)',
     personalizado: 'Plan a medida',
     infoRegalo: 'El bono no necesita fecha. Te lo preparamos por WhatsApp con el nombre de quien lo recibe.',
     infoPersonalizado: 'Cuéntanos la idea en las notas. Si eliges día y franja, lo miramos para esa fecha.',
@@ -50,6 +50,7 @@ const TX = {
     sinTurnos: 'Ese día no hay hueco para esta salida.',
     elegirFranja: 'Elige franja',
     elegirHora: 'Elige la hora de salida',
+    horaContacto: 'Si la hora que buscas no aparece, <a href="https://wa.me/34687549223" target="_blank" rel="noopener">escribe al patrón</a>.',
     horaFija: 'Horario',
     salida: 'Salida',
     vuelta: 'Vuelta',
@@ -107,7 +108,7 @@ const TX = {
     pkDesde: 'from',
     pkDuracion: 'Duration',
     pkSalida: 'Choose your trip',
-    regalo: 'Gift voucher (pay online, 6 months)',
+    regalo: 'Gift voucher (pay online, 12 months)',
     personalizado: 'Tailor-made plan',
     infoRegalo: 'The voucher needs no date. We prepare it on WhatsApp with the recipient’s name.',
     infoPersonalizado: 'Tell us your idea in the notes. If you pick a day and time slot, we will check that date.',
@@ -120,6 +121,7 @@ const TX = {
     sinTurnos: 'No room that day for this trip.',
     elegirFranja: 'Pick a time slot',
     elegirHora: 'Pick your start time',
+    horaContacto: 'If the time you want is not listed, <a href="https://wa.me/34687549223" target="_blank" rel="noopener">message the skipper</a>.',
     horaFija: 'Time',
     salida: 'Departure',
     vuelta: 'Back',
@@ -571,7 +573,7 @@ const Reservas = {
       // Rejilla de horas de salida, cada 30 minutos.
       html = `<p class="horarios-titulo">${this.tx('elegirHora')}</p><div class="horas-elegir">${ops
         .map(o => `<label class="hora-op" title="${o.libre ? escapar(this.tx('vueltaA', Horario.bonita(o.fin))) : this.tx('horaNoLibre')}">${radio(o)}<span>${Horario.bonita(o.inicio)}</span></label>`)
-        .join('')}</div>`;
+        .join('')}</div><p class="small horas-contacto">${this.tx('horaContacto')}</p>`;
     } else {
       // Puesta de sol o fecha especial: la hora viene dada.
       const o = ops[0];
@@ -857,6 +859,7 @@ const Reservas = {
     const params = new URLSearchParams(location.search);
     const pedido = params.get('servicio') || params.get('service');
     if (pedido && $(`#servicio option[value="${CSS.escape(pedido)}"]`)) $('#servicio').value = pedido;
+    else if ($('#servicio option[value="paseo"]')) $('#servicio').value = 'paseo'; // por defecto, la de 4 h (se paga directamente)
     this.pintarPicker();
 
     const hoy = new Date();
