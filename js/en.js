@@ -198,7 +198,7 @@ const EN = {
   confTexto2: 'The Centuria is not part of a rental fleet: it is the skipper’s own boat, restored in 2024 and skippered by him on every trip, with first-hand knowledge of every cove and of where to shelter when the levante blows.',
   fechasEyebrow: '2027 calendar',
   promoRegaloTitulo: 'A day at sea, as a gift',
-  promoRegaloTexto: 'Choose the trip, personalise it with the recipient’s name and it arrives instantly, ready to print or send. Valid for six months.',
+  promoRegaloTexto: 'Choose the trip, personalise it with the recipient’s name and it arrives instantly, ready to print or send. Valid for twelve months.',
   promoEmpTitulo: 'Teams, clients and productions',
   promoEmpTexto: 'Private trips for teams, client hospitality and photo or video shoots, with catering on board and a tailored proposal.',
   opinionesEyebrow: 'Reviews',

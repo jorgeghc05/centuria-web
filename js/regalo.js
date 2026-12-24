@@ -118,7 +118,7 @@
 
   // ---------- Selector de salida (mismas tarjetas que en reservas) ----------
   const datosDe = id => (typeof SALIDAS !== 'undefined' ? SALIDAS.find(s => s.id === id) : null) || null;
-  const fotoDe = s => ((s && s.fotos) || []).find(f => /\.(jpe?g|png|webp)$/i.test(f) && !/_entera\./.test(f)) || '';
+  const fotoDe = s => { const l = (s && s.fotos) || []; return l.find(f => /\.(jpe?g|png|webp)$/i.test(f) && !/_entera\./.test(f)) || l.find(f => /\.(jpe?g|png|webp)$/i.test(f)) || ''; };
 
   function grupos() {
     const mapa = new Map();
