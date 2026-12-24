@@ -2625,3 +2625,7 @@ html.sin-scroll { overflow: hidden; }
 /* Más aire entre el nombre y el menú */
 .top .brand { margin-right: 8px; }
 @media (min-width: 1420px) { .top .brand { margin-right: 28px; } }
+
+/* Etiqueta "Bono regalo" más visible */
+.eyebrow-bono { display: inline-block; font-family: inherit; font-size: 1.05rem; font-weight: 700; letter-spacing: 0.06em; color: #fff; background: var(--accent); padding: 7px 16px; border-radius: 999px; margin-bottom: 14px; }
+.promo--regalo h2 { font-size: clamp(1.75rem, 3vw, 2.4rem); }
