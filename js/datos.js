@@ -16,7 +16,7 @@ const CONFIG = {
   senalPorPersona: 20,
   // Ley 11/2021: operaciones de 1.000 € o más no se pueden pagar en efectivo.
   limiteEfectivo: 1000,
-  mesesValidezBono: 6,
+  mesesValidezBono: 12,
   email: 'info@centuriaseaadventure.com',
   redes: {
     instagram: 'https://www.instagram.com/centuria_sea_adventure/',

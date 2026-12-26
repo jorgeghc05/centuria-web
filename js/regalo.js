@@ -139,7 +139,7 @@
       const dp = datosDe(g.id);
       const nombre = dp && dp[l] ? dp[l].nombre : (l === 'en' ? g.items[0].en : g.items[0].nombre);
       const marcada = g.items.some(i => i.id === elegida);
-      const foto = fotoDe(dp) || fotoDe(datosDe(g.items[0].id));
+      const foto = fotoDe(dp) || g.items.map(i => fotoDe(datosDe(i.id))).find(Boolean) || ((typeof SALIDAS !== 'undefined' ? SALIDAS : []).filter(x => x.grupo === g.id).map(fotoDe).find(Boolean)) || '';
       const minPrecio = Math.min(...g.items.map(i => i.precio));
       const horas = g.items.map(i => i.horas).join(' · ');
       const sub = `${horas} h · ${g.items.length > 1 ? t('desde') + ' ' : ''}${euros(minPrecio)}`;

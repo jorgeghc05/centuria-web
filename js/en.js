@@ -47,7 +47,6 @@ const EN = {
   bonoEtiqueta: 'Gift voucher',
   bonoSalida: 'Sunset trip for Ana and Luis',
   bonoDetalle: 'Up to 8 people, leaving from El Candado',
-  bonoValidez: 'Valid until 23 April 2027',
   rutasTitulo: 'Where we sail',
   ruta1Titulo: 'Towards Málaga',
   ruta1Texto: 'Peñón del Cuervo, Baños del Carmen and the bay. Ten minutes from the marina, so this is the route for short trips and sunsets.',
