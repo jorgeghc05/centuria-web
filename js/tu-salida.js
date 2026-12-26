@@ -71,7 +71,7 @@ const TS_TX = {
       c === 0 ? 'Despejado' : c <= 2 ? 'Poco nuboso' : c === 3 ? 'Nublado' : c <= 48 ? 'Niebla' : c <= 67 ? 'Lluvia' : c <= 77 ? 'Nieve' : c <= 82 ? 'Chubascos' : 'Tormenta',
     // Encuentro
     encuentro: 'Punto de encuentro',
-    encuentroTexto: 'Puerto Deportivo El Candado<br>Carretera de Almería (La Araña), 74 · 29018 Málaga',
+    encuentroTexto: 'Puerto Deportivo El Candado<br>Carretera de Almería, 74-76 · 29017 Málaga',
     llegaAntes: h => `Llega 5 minutos antes${h ? `, sobre las <strong>${h}</strong>` : ''}. El patrón te manda el pantalán exacto por WhatsApp.`,
     comoLlegar: 'Cómo llegar',
     coche: '<strong>En coche:</strong> A-7 o N-340, salida El Candado. Hay aparcamiento alrededor del club.',
@@ -168,7 +168,7 @@ const TS_TX = {
     cielo: c =>
       c === 0 ? 'Clear' : c <= 2 ? 'A few clouds' : c === 3 ? 'Cloudy' : c <= 48 ? 'Fog' : c <= 67 ? 'Rain' : c <= 77 ? 'Snow' : c <= 82 ? 'Showers' : 'Storm',
     encuentro: 'Meeting point',
-    encuentroTexto: 'El Candado Marina<br>Carretera de Almería (La Araña), 74 · 29018 Málaga',
+    encuentroTexto: 'El Candado Marina<br>Carretera de Almería, 74-76 · 29017 Málaga',
     llegaAntes: h => `Please arrive 5 minutes early${h ? `, around <strong>${h}</strong>` : ''}. The skipper sends you the exact pontoon on WhatsApp.`,
     comoLlegar: 'Get directions',
     coche: '<strong>By car:</strong> A-7 or N-340, El Candado exit. There is parking around the club.',
@@ -805,7 +805,7 @@ const TuSalida = {
       `DTSTART:${utc(inicio)}`,
       `DTEND:${utc(fin)}`,
       `SUMMARY:${esc(`Centuria · ${this.nombreSalida()}`)}`,
-      `LOCATION:${esc('Puerto Deportivo El Candado, Carretera de Almería (La Araña) 74, 29018 Málaga')}`,
+      `LOCATION:${esc('Puerto Deportivo El Candado, Carretera de Almería, 74-76, 29017 Málaga')}`,
       `DESCRIPTION:${esc(`${this.t('llegaAntes', '').replace(/<[^>]+>/g, '')}\n${this.url()}`)}`,
       `URL:${this.url()}`,
       'BEGIN:VALARM',
