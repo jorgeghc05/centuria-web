@@ -2289,6 +2289,10 @@ html.sin-scroll { overflow: hidden; }
 .sol-k--banda { background: rgba(16, 114, 184, 0.25); }
 .sol-k--sol { height: 2px; background: var(--accent); vertical-align: 4px; }
 .sol-ayuda { margin-left: auto; color: var(--text-3); }
+.ficha .sol { margin: 20px 0; padding: 14px 12px 12px; }
+.ficha .sol-grafica svg { min-width: 0; }
+.ficha .sol-eje { font-size: 14px; }
+.ficha .sol-lectura dl { flex-basis: 100%; gap: 20px; }
 
 /* =====================================================================
    Acabado sobrio: sin resplandores ni etiquetas de plantilla

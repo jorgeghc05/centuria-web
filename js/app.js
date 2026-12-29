@@ -493,6 +493,7 @@ const Ficha = {
           </ul>
           <p class="ficha-lead">${escapar(t.texto)}</p>
           ${t.mas ? `<p>${escapar(t.mas)}</p>` : ''}
+          ${s.modo === 'sol' ? '<div class="sol" data-curva-sol></div>' : ''}
           ${t.plan ? `<h3>${Idioma.t('plan')}</h3><ol class="ficha-plan">${t.plan.map(p => `<li>${escapar(p)}</li>`).join('')}</ol>` : ''}
           ${this.htmlComun(s)}
           <p class="ficha-colab">${Idioma.t('colab')}</p>
@@ -552,6 +553,7 @@ const Ficha = {
     $('#ficha-pie').innerHTML = pie;
     $('#ficha-cuerpo').scrollTop = 0;
     activarCarruseles(caja);
+    $$('[data-curva-sol]', caja).forEach(el => new CurvaSol(el, { compacta: true }));
     if (!this.abierta) this.origenFoco = document.activeElement;
     this.abierta = id;
     caja.classList.add('open');

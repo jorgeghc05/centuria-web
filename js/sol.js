@@ -33,10 +33,11 @@ const SOL_TX = {
 };
 
 class CurvaSol {
-  constructor(raiz) {
+  constructor(raiz, { compacta = false } = {}) {
     this.raiz = raiz;
-    this.W = 1000;
-    this.H = 360;
+    // Compacta: dentro de la ficha lateral, mucho más estrecha que la página.
+    this.W = compacta ? 480 : 1000;
+    this.H = compacta ? 340 : 360;
     this.M = { izq: 54, der: 16, arr: 18, aba: 38 };
     const hoy = hoyISO();
     this.dias = [];
@@ -51,7 +52,6 @@ class CurvaSol {
     this.max = Math.ceil((Math.max(...this.dias.map(d => d.vuelta)) + 10) / 60) * 60;
     this.i = 0;
     this.pintar();
-    Idioma.alCambiar.push(() => this.pintar());
   }
 
   t(clave) {
@@ -113,7 +113,7 @@ class CurvaSol {
       if (i !== 0) meses += `<line class="sol-rejilla sol-rejilla--mes" x1="${this.x(i).toFixed(1)}" x2="${this.x(i).toFixed(1)}" y1="${this.M.arr}" y2="${this.H - this.M.aba}"/>`;
       const fin = this.dias.findIndex((d, j) => j > i && d.fecha.endsWith('-01'));
       const ancho = this.x(fin === -1 ? 364 : fin) - this.x(i);
-      if (ancho < 34) return;
+      if (ancho < 26) return;
       const nombre = new Intl.DateTimeFormat(locale, { month: 'short', timeZone: 'UTC' }).format(new Date(`${dia.fecha}T12:00:00Z`)).replace('.', '');
       meses += `<text class="sol-eje sol-eje--mes" x="${(this.x(i) + ancho / 2).toFixed(1)}" y="${this.H - 14}" text-anchor="middle">${nombre}</text>`;
     });
@@ -167,5 +167,9 @@ class CurvaSol {
 }
 
 document.addEventListener('DOMContentLoaded', () => {
-  document.querySelectorAll('[data-curva-sol]').forEach(el => new CurvaSol(el));
+  document.querySelectorAll('[data-curva-sol]:not(.ficha [data-curva-sol])').forEach(el => {
+    const curva = new CurvaSol(el);
+    // La ficha se repinta sola al cambiar de idioma; aquí solo las curvas fijas de la página.
+    Idioma.alCambiar.push(() => curva.pintar());
+  });
 });
