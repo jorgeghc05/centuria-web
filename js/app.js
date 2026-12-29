@@ -493,7 +493,7 @@ const Ficha = {
           </ul>
           <p class="ficha-lead">${escapar(t.texto)}</p>
           ${t.mas ? `<p>${escapar(t.mas)}</p>` : ''}
-          ${s.modo === 'sol' ? '<div class="sol" data-curva-sol></div>' : ''}
+          ${s.modo === 'sol' ? '<div class="sol" data-curva-sol></div>' : `<div class="graf" data-grafico="${s.id}"></div>`}
           ${t.plan ? `<h3>${Idioma.t('plan')}</h3><ol class="ficha-plan">${t.plan.map(p => `<li>${escapar(p)}</li>`).join('')}</ol>` : ''}
           ${this.htmlComun(s)}
           <p class="ficha-colab">${Idioma.t('colab')}</p>
@@ -524,6 +524,7 @@ const Ficha = {
           </ul>
           <p class="ficha-lead">${escapar(t.texto)}</p>
           ${e.provisional ? `<p class="small">${Idioma.t('notaProvisional')}</p>` : ''}
+          <div class="graf" data-grafico="${e.id}"></div>
           ${this.htmlComun({ incluye: { es: ['Patrón durante toda la salida', 'Plaza por persona en un barco compartido', 'Baño completo y ducha a bordo', 'Gasolina, amarre, seguros e IVA'], en: ['Skipper for the whole trip', 'A place per person on a shared boat', 'Full bathroom and shower on board', 'Fuel, mooring, insurance and VAT'] } })}
         </div>`,
       pie: `<div class="ficha-precios"><div class="ficha-precio"><strong>${formatoPrecio(e.precioPersona)}</strong><span>${Idioma.t('porPersonaCorto')}</span>
@@ -554,6 +555,7 @@ const Ficha = {
     $('#ficha-cuerpo').scrollTop = 0;
     activarCarruseles(caja);
     $$('[data-curva-sol]', caja).forEach(el => new CurvaSol(el, { compacta: true }));
+    $$('[data-grafico]', caja).forEach(el => Graficos.pintar(el));
     if (!this.abierta) this.origenFoco = document.activeElement;
     this.abierta = id;
     caja.classList.add('open');

@@ -2633,3 +2633,26 @@ html.sin-scroll { overflow: hidden; }
 /* Etiqueta "Bono regalo" más visible */
 .eyebrow-bono { display: inline-block; font-family: inherit; font-size: 1.05rem; font-weight: 700; letter-spacing: 0.06em; color: #fff; background: var(--accent); padding: 7px 16px; border-radius: 999px; margin-bottom: 14px; }
 .promo--regalo h2 { font-size: clamp(1.75rem, 3vw, 2.4rem); }
+
+/* Gráficos de la ficha «Más información» (js/graficos.js) */
+.graf { margin: 20px 0; padding: 18px 16px 14px; border-radius: 16px; background: var(--bg); box-shadow: 0 0 0 1px var(--border-2), var(--shadow); }
+.ficha .graf-titulo { margin: 0 0 10px; font-family: var(--font-sans); font-size: 1.0625rem; font-weight: 600; letter-spacing: -0.02em; text-transform: none; color: var(--ink); }
+.ficha .graf-lectura { min-height: 3em; margin: 0 0 8px; color: var(--ink); }
+.graf-barras { display: flex; gap: 3px; }
+.graf-barra { flex: 1; min-width: 0; display: flex; flex-direction: column; align-items: center; gap: 4px; padding: 0; border: 0; background: none; font: inherit; font-size: 0.6875rem; color: var(--text-2); cursor: pointer; font-variant-numeric: tabular-nums; }
+.graf-col { display: flex; align-items: flex-end; width: 100%; height: 120px; }
+.graf-col i { width: 100%; border-radius: 4px 4px 0 0; background: rgba(16, 114, 184, 0.28); transition: background 0.15s; }
+.graf-barra[aria-pressed="true"] { color: var(--ink); font-weight: 600; }
+.graf-barra[aria-pressed="true"] i { background: var(--accent); }
+.ficha .graf-pie { margin: 10px 0 0; font-size: 0.75rem; color: var(--text-3); }
+.graf-mando { display: grid; gap: 6px; margin-bottom: 12px; }
+.graf-mando input { width: 100%; accent-color: var(--accent); }
+.ficha .graf-linea { list-style: none; margin: 0; padding: 0; }
+.graf-linea li { display: grid; grid-template-columns: 3.4em 14px 1fr; column-gap: 10px; padding-bottom: 14px; position: relative; }
+.graf-linea li::before { content: ''; grid-column: 2; grid-row: 1; width: 10px; height: 10px; margin: 6px 2px 0; border-radius: 50%; background: var(--bg); box-shadow: inset 0 0 0 2px var(--accent); position: relative; z-index: 1; }
+.graf-linea li:not(:last-child)::after { content: ''; position: absolute; left: calc(3.4em + 16px); top: 14px; bottom: -6px; width: 2px; background: rgba(16, 114, 184, 0.25); }
+.graf-linea time { grid-column: 1; grid-row: 1; font-weight: 600; font-variant-numeric: tabular-nums; text-align: right; color: var(--ink); }
+.graf-linea span { grid-column: 3; grid-row: 1; }
+.graf-linea small { display: block; color: var(--text-2); }
+.graf-linea .graf-clave::before { background: var(--accent); }
+.graf-linea .graf-clave span { font-weight: 600; color: var(--ink); }
