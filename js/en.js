@@ -191,7 +191,7 @@ const EN = {
   tarGrupoT: 'Large group',
   tarGrupo: 'Contact the skipper to check availability for two boats.',
   preciosNota2: 'Prices per trip for the whole group, VAT and fuel included. Special dates are priced per person. Book with a €50 deposit per trip (€20 per person on special dates).',
-  ocasionesLista2: '<li><a href="stag-and-hen-party-boat-malaga.html">Stag and hen parties</a></li><li><a href="birthday-boat-party-malaga.html">Birthdays</a></li><li><a href="#ficha=celebracion">Proposals and anniversaries</a></li><li><a href="fishing-trip-malaga.html">Fishing</a></li><li><a href="dolphin-watching-malaga.html">Dolphins</a></li><li><a href="disponibilidad.html?servicio=personalizado">Tailor-made plan</a></li>',
+  ocasionesLista2: '<li><a href="stag-and-hen-party-boat-malaga.html">Stag and hen parties</a></li><li><a href="birthday-boat-party-malaga.html">Birthdays</a></li><li><a href="proposal-anniversary-boat-trip-malaga.html">Proposals and anniversaries</a></li><li><a href="fishing-trip-malaga.html">Fishing</a></li><li><a href="dolphin-watching-malaga.html">Dolphins</a></li><li><a href="disponibilidad.html?servicio=personalizado">Tailor-made plan</a></li>',
   confEyebrow2: 'Who takes you out',
   confTitulo2: 'Owner-captain, at the helm on every trip',
   confTexto2: 'The Centuria is not part of a rental fleet: it is the skipper’s own boat, restored in 2024 and skippered by him on every trip, with first-hand knowledge of every cove and of where to shelter when the levante blows.',
